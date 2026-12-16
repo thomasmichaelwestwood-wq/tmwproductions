@@ -170,7 +170,7 @@
       margin: 2rem 0;
     }
 
-    /* CALENDLY SECTION */
+    /* BOOK A CALL SECTION */
     .book-call {
       background: var(--black);
       padding: 5rem 2rem;
@@ -671,10 +671,8 @@
         <p style="max-width: 560px; margin: 0 auto; opacity: 0.75;">Rather than filling in a form, pick a time that suits you and we'll have a quick 30-minute chat about your event — no pressure, no obligation.</p>
       </div>
       <div class="book-call__embed reveal">
-        <div class="calendly-inline-widget"
-          data-url="https://calendly.com/tmwproductions-info/30min?background_color=0d0515&text_color=ffffff&primary_color=ba8dbd&hide_gdpr_banner=1"
-          style="min-width:320px;height:700px;">
-        </div>
+        <style>iframe[data-pb-book]{height:1250px}@media(min-width:760px){iframe[data-pb-book]{height:740px}}</style>
+        <iframe data-pb-book="" src="https://tmw.planningbeats.com/book/54bdaddf-a87e-49b1-ace1-5d202b267510?embed=1" title="Book a free enquiry call with TMW Productions" loading="lazy" width="100%" height="1250" style="border:none;display:block;width:100%;background:transparent;" scrolling="no"></iframe>
       </div>
     </div>
   </section>
@@ -799,7 +797,7 @@
   </footer>
 
   <script src="js/main.js"></script>
-  <script src="https://assets.calendly.com/assets/external/widget.js" async></script>
+  <script>(function(){if(window.__pbBookResize)return;window.__pbBookResize=1;window.addEventListener('message',function(e){var d=e.data;if(!d||!d.type)return;var fs=document.querySelectorAll('iframe[data-pb-book]');var f=null;for(var i=0;i<fs.length;i++){if(fs[i].contentWindow===e.source){f=fs[i];break;}}if(!f)return;if(d.type==='pb-book-resize'&&typeof d.height==='number'&&d.height>0){f.style.height=Math.ceil(d.height)+'px';}else if(d.type==='pb-book-scroll'){var r=f.getBoundingClientRect().top,t=r+(typeof d.top==='number'?d.top:0),h=window.innerHeight,y=null;if(typeof d.bottom==='number'){var b=r+d.bottom;if(b>h){y=Math.min(t,b-h+32);}else if(t<0){y=t;}}else if(t<0||t>h*0.5){y=t;}if(y!==null){y=window.pageYOffset+y-16;try{window.scrollTo({top:y,behavior:'smooth'});}catch(_){window.scrollTo(0,y);}}}})})();</script>
 
 
 </body>
