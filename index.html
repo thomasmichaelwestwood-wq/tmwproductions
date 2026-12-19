@@ -419,6 +419,7 @@
       .c-reveal { opacity: 1 !important; transform: none !important; }
     }
   </style>
+  <script src="js/analytics.js" defer></script>
 </head>
 <body class="c-body">
   <a class="skip-link" href="#c-main">Skip to content</a>
@@ -766,7 +767,7 @@
       </div>
     </div>
     <div class="footer__bottom">
-      <p>&copy; 2024&ndash;2026 TMW Productions. All rights reserved. &middot; <a href="terms.html" style="color:inherit; text-decoration:underline;">Terms &amp; Conditions</a></p>
+      <p>&copy; 2024&ndash;2026 TMW Productions. All rights reserved. &middot; <a href="terms.html" style="color:inherit; text-decoration:underline;">Terms &amp; Conditions</a> <span class="js-cookie-settings-wrap" hidden>&middot; <button type="button" class="js-cookie-settings" style="background:none; border:none; padding:0; font:inherit; color:inherit; text-decoration:underline; cursor:pointer;">Cookie settings</button></span></p>
     </div>
   </footer>
 
@@ -788,6 +789,13 @@
       var shown = false, timer;
       function open() {
         if (shown) return;
+        // Don't stack on top of the cookie banner: wait until it is answered.
+        if (document.documentElement.classList.contains('consent-pending')) {
+          clearTimeout(timer);
+          window.removeEventListener('scroll', onScroll);
+          document.addEventListener('tmw:consent-decided', function () { setTimeout(open, 1200); }, { once: true });
+          return;
+        }
         shown = true;
         clearTimeout(timer);
         window.removeEventListener('scroll', onScroll);
