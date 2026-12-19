@@ -9,7 +9,7 @@
  * While it is empty, this script does nothing and shows no banner.
  */
 (function () {
-  var GA_ID = '';
+  var GA_ID = 'G-1RHL9KN3LT';
   var KEY = 'tmw_cookie_consent'; // 'granted' | 'denied'
 
   if (!GA_ID) return;
