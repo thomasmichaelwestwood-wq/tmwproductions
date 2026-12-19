@@ -4,7 +4,7 @@ A complete handoff document for rebuilding the "dark grey + black" homepage
 concept in any AI model, tool, or codebase. Self-contained: prompt, design
 tokens, section spec, signature effects, dependencies, and full source.
 
-- **Live preview:** https://www.tmwproductions.co.uk/concept-slate.html
+- **Live preview:** https://tmwproductions.co.uk/concept-slate.html
 - **Brief:** engage a visitor fast without overwhelming them — minimal copy,
   big emotional photography, one repeated call-to-action.
 - **Chosen direction:** dark grey canvas + black feature sections, purple as a
