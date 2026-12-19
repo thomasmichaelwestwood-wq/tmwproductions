@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /wedding.html
 
-Sitemap: https://www.tmwproductions.co.uk/sitemap.xml
+Sitemap: https://tmwproductions.co.uk/sitemap.xml
