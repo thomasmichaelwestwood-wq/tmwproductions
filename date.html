@@ -220,7 +220,28 @@
       text-align: center;
       margin-top: 1rem;
     }
+
+    /* Cookie settings control, revealed by js/analytics.js once analytics is on */
+    .page-footer {
+      margin-top: 3rem;
+      text-align: center;
+      font-size: 0.8rem;
+      opacity: 0.65;
+    }
+
+    .page-footer button {
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      color: var(--purple-mist);
+      text-decoration: underline;
+      cursor: pointer;
+    }
+
+    .page-footer button:hover { color: var(--white); }
   </style>
+  <script src="js/analytics.js" defer></script>
 </head>
 <body>
 
@@ -245,6 +266,12 @@
     </div>
     <p class="sync-note" id="syncNote">Live from Planning Beats</p>
   </div>
+
+  <footer class="page-footer">
+    <span class="js-cookie-settings-wrap" hidden>
+      <button type="button" class="js-cookie-settings">Cookie settings</button>
+    </span>
+  </footer>
 
 <script>
   const picker   = document.getElementById('datePicker');
