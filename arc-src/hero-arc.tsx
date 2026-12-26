@@ -6,10 +6,24 @@ const look = { speed: 0.6, spacing: 7, dotSize: 7, brightness: 1, hue: 18, archH
 
 const DRIFT_SECONDS = 8;
 const SETTLE_SECONDS = 2.5;
+const MAX_WAIT_FOR_CONSENT_MS = 10_000;
+
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+// The cookie message covers the arc on phones, so hold the entrance until it's answered.
+// js/analytics.js sets the class and fires the event. If it's ignored, start anyway.
+function cookieMessageAnswered() {
+  if (!document.documentElement.classList.contains("consent-pending")) return Promise.resolve();
+  return new Promise<void>((resolve) => {
+    document.addEventListener("tmw:consent-decided", () => resolve(), { once: true });
+    window.setTimeout(resolve, MAX_WAIT_FOR_CONSENT_MS);
+  });
+}
 
 // Rises once, drifts, slows to a stop, then swaps to a still copy so nothing keeps redrawing.
 async function startArc(mount: HTMLElement) {
   const { gsap } = await import("gsap");
+  if (!reduceMotion) await cookieMessageAnswered();
   const stage = document.createElement("div");
   stage.style.height = "100%";
   mount.append(stage);
@@ -33,7 +47,7 @@ async function startArc(mount: HTMLElement) {
   };
 
   draw();
-  if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if (reduceMotion) {
     gsap.delayedCall(0.3, freeze);
     return;
   }
