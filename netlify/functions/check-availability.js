@@ -7,6 +7,9 @@
  * Fetches the Planning Beats iCal feed and returns whether
  * the requested date is free or booked.
  *
+ * Also: ?mode=list (booked dates only) and, with no parameters, how full each
+ * year is.
+ *
  * Requires env var: PLANNING_BEATS_ICAL_URL
  */
 
@@ -108,7 +111,7 @@ function isDateBooked(icalText, targetDate) {
   return false;
 }
 
-// ── Extract all events from iCal ──────────────────────────────────────────────
+// ── Extract booked dates from iCal ──────────────────────────────────────────────
 
 function parseAllEvents(icalText) {
   const events = [];
@@ -117,16 +120,14 @@ function parseAllEvents(icalText) {
 
   for (const block of blocks) {
     const startMatch   = block.match(/^DTSTART[^\r\n]*/m);
-    const summaryMatch = block.match(/^SUMMARY[^\r\n]*/m);
     if (!startMatch) continue;
 
     const eventStart = parseIcalDate(startMatch[0]);
     if (!eventStart) continue;
 
     const dateStr  = `${eventStart.getFullYear()}-${String(eventStart.getMonth()+1).padStart(2,'0')}-${String(eventStart.getDate()).padStart(2,'0')}`;
-    const summary  = summaryMatch ? summaryMatch[0].replace(/^SUMMARY[^:]*:/i,'').trim() : '';
 
-    events.push({ date: dateStr, summary });
+    events.push({ date: dateStr });
   }
 
   return events.sort((a, b) => a.date.localeCompare(b.date));
@@ -141,27 +142,12 @@ exports.handler = async function (event) {
 
   const params  = event.queryStringParameters || {};
   const dateStr = params.date;
-  const mode    = params.mode || (event.path && event.path.includes('availability') ? 'percentages' : null);
+  // A date always means "is this date free?". With no date and no mode, return the
+  // yearly percentages, which is what /availability.json relies on.
+  const mode    = dateStr ? null : (params.mode || 'percentages');
 
-  // ── Debug mode: return raw iCal sample ──────────────────────────────────
-  if (mode === 'debug') {
-    const icalUrl = process.env.PLANNING_BEATS_ICAL_URL;
-    const apiKey  = process.env.PLANNING_BEATS_API_KEY;
-    if (!icalUrl) return respond(500, { error: 'Calendar not configured' });
-    try {
-      const icalText = await fetchText(icalUrl, apiKey);
-      const events   = parseAllEvents(icalText);
-      return respond(200, {
-        total_events: events.length,
-        events_sample: events.slice(0, 10),
-        raw_sample: icalText.slice(0, 3000)
-      });
-    } catch (err) {
-      return respond(500, { error: err.message });
-    }
-  }
-
-  // ── List mode: return all booked events ──────────────────────────────────
+  // ── List mode: return booked dates only ──────────────────────────────────
+  // This address is public, so never add titles, clients or venues here.
   if (mode === 'list') {
     const icalUrl = process.env.PLANNING_BEATS_ICAL_URL;
     const apiKey  = process.env.PLANNING_BEATS_API_KEY;

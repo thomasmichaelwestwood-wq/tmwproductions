@@ -192,11 +192,6 @@
       flex-shrink: 0;
     }
 
-    .booked-item .bname {
-      text-align: right;
-      opacity: 0.9;
-    }
-
     .empty-state {
       font-size: 0.85rem;
       opacity: 0.45;
@@ -317,10 +312,9 @@
             result.innerHTML = `<div class="result-status">✓ Available</div>
               <div class="result-detail">${formatted}</div>`;
           } else if (data.available === false) {
-            const match = allEvents.find(e => e.date === val);
             result.className = 'booked';
             result.innerHTML = `<div class="result-status">✕ Already Booked</div>
-              <div class="result-detail">${formatted}${match && match.summary ? `<br><strong>${match.summary}</strong>` : ''}</div>`;
+              <div class="result-detail">${formatted}</div>`;
             // Switch to the right year tab
             const year = new Date(val + 'T00:00:00').getFullYear();
             if (year !== activeYear) showYear(year);
@@ -352,7 +346,6 @@
     listEl.innerHTML = items.map(e =>
       `<div class="booked-item">
         <span class="bdate">${fmtShort(e.date)}</span>
-        <span class="bname">${e.summary || '—'}</span>
       </div>`
     ).join('');
   }
