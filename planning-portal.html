@@ -236,7 +236,7 @@
 
     /* Save as web app section */
     .pb-save-section {
-      background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%);
+      background: var(--purple-clarity);
       padding: 5rem 5%;
     }
 
@@ -357,6 +357,7 @@
     .page-hero--portal::before { background-image: url('images/234869517_376895937373871_5136047450381745909_n_edited_edited.jpg'); }
   </style>
   <script src="js/analytics.js" defer></script>
+  <link rel="stylesheet" href="css/refresh.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -394,7 +395,6 @@
   <!-- PAGE HERO -->
   <section class="page-hero page-hero--portal" id="main-content">
     <div class="page-hero__content">
-      <span class="section__label" style="animation: fadeInDown 0.8s ease both;">Planning Portal</span>
       <h1 style="animation: fadeInUp 0.8s ease 0.2s both;">Your Event, <br>Planned Your Way</h1>
       <p style="max-width: 550px; opacity: 0.85; margin-top: 1rem; animation: fadeInUp 0.8s ease 0.4s both;">
         Every booking includes free access to Planning Beats, a simple, easy-to-use online portal where you can sort your music, timeline, and event details, all in one place, at your own pace.
@@ -497,7 +497,7 @@
       <div class="pb-feature__text reveal-right">
         <div class="pb-feature__icon"><i class="fa-solid fa-magnifying-glass"></i></div>
         <span class="pb-feature__label">Search</span>
-        <h2 class="pb-feature__title">Find Any Song You Want</h2>
+        <h2 class="pb-feature__title">Find Any Song <span class="tone">You Want</span></h2>
         <p class="pb-feature__desc">
           Browse from millions of tracks using the built-in search. Found something you love? Add it straight to your list. Found something you'd rather never hear? Mark it as a must-not-play. Simple as that.
         </p>
@@ -510,9 +510,9 @@
         <img loading="lazy" decoding="async" src="images/Song List Mobile Graphic (2).png" alt="Song List on Planning Beats" class="pb-feature__mockup" />
       </div>
       <div class="pb-feature__text reveal-left">
-        <div class="pb-feature__icon"><i class="fa-solid fa-list-music"></i></div>
+        <div class="pb-feature__icon"><i class="fa-solid fa-music"></i></div>
         <span class="pb-feature__label">Music</span>
-        <h2 class="pb-feature__title">Your Playlist, Your Rules</h2>
+        <h2 class="pb-feature__title">Your Playlist, <span class="tone">Your Rules</span></h2>
         <p class="pb-feature__desc">
           Build your must-play list, flag songs you definitely don't want, and add any special tracks for key moments — first dance, walkout, cake cutting. Everything in one place, ready when you are.
         </p>
@@ -527,7 +527,7 @@
       <div class="pb-feature__text reveal-right">
         <div class="pb-feature__icon"><i class="fa-solid fa-timeline"></i></div>
         <span class="pb-feature__label">Timeline</span>
-        <h2 class="pb-feature__title">Map Out Your Whole Day</h2>
+        <h2 class="pb-feature__title">Map Out <span class="tone">Your Whole Day</span></h2>
         <p class="pb-feature__desc">
           Set your key times — when guests arrive, when dinner starts, when the first dance is, when the evening ends. I'll use this to make sure the music fits perfectly around every moment of your day.
         </p>
@@ -542,7 +542,7 @@
       <div class="pb-feature__text reveal-left">
         <div class="pb-feature__icon"><i class="fa-solid fa-clipboard-question"></i></div>
         <span class="pb-feature__label">Details</span>
-        <h2 class="pb-feature__title">Tell Me Everything I Need to Know</h2>
+        <h2 class="pb-feature__title">Tell Me Everything <span class="tone">I Need to Know</span></h2>
         <p class="pb-feature__desc">
           A short set of questions covers all the important details — your venue, your vibe, your guests, any special announcements. Answer them when it suits you and I'll have everything I need well before the day.
         </p>
@@ -559,10 +559,9 @@
       </div>
       <div class="reveal-right">
         <div style="width:48px;height:48px;background:rgba(186,141,189,0.15);border:1px solid rgba(186,141,189,0.3);border-radius:12px;display:flex;align-items:center;justify-content:center;font-size:1.3rem;color:var(--purple-mist);margin-bottom:1.2rem;">
-          <i class="fa-solid fa-arrow-down-to-line"></i>
+          <i class="fa-solid fa-download"></i>
         </div>
-        <span class="section__label" style="text-align:left;">One Tap Away</span>
-        <h2 class="section__title" style="text-align:left;">Save It to Your Home Screen</h2>
+        <h2 class="section__title" style="text-align:left;">Save It <span class="tone">to Your Home Screen</span></h2>
         <p style="opacity: 0.8; line-height: 1.8; margin-bottom: 1.5rem;">
           Planning Beats works as a web app — which means you can add it to your phone's home screen just like any other app. No app store needed. Tap it, you're in. It's that easy.
         </p>
@@ -576,8 +575,7 @@
 
   <!-- INCLUDED IN ALL BOOKINGS -->
   <section class="pb-included">
-    <span class="section__label reveal">No Extra Cost</span>
-    <h2 class="pb-included__title reveal">Included in Every Booking. No Exceptions.</h2>
+    <h2 class="pb-included__title reveal">Included in Every Booking. <span class="tone">No Exceptions.</span></h2>
     <p class="pb-included__desc reveal">
       You don't need to pay anything extra or sign up for a separate service. The moment you book with me, you get full access to the Planning Beats portal — completely free. It's just part of how I work.
     </p>
@@ -618,13 +616,12 @@
 
   <!-- CTA BANNER -->
   <section class="cta-banner">
-    <span class="section__label reveal">Ready to Book?</span>
-    <h2 class="reveal">Let's Get You Planned</h2>
+    <h2 class="reveal">Let's Get <span class="tone">You Planned</span></h2>
     <p class="reveal">Book your date and you'll get access to your own planning portal straight away. No waiting, no extra setup, just a simple, stress-free way to get everything sorted.</p>
     <div class="reveal">
       <a href="contact.html" class="btn btn--primary" style="margin-right: 1rem;">Check Your Date</a>
     </div>
-    <p style="margin-top: 2rem; opacity: 0.5; font-size: 0.8rem; text-align: center; width: 100%;" class="reveal"><span style="white-space: nowrap;">Planning portal included free</span><span style="margin: 0 0.6em; opacity: 0.5;">&middot;</span><span style="white-space: nowrap;">Evening entertainment from £595</span><span style="margin: 0 0.6em; opacity: 0.5;">&middot;</span><span style="white-space: nowrap;">£100 deposit to secure your date</span></p>
+    <p style="margin-top: 2rem; opacity: 0.85; font-size: 0.8rem; text-align: center; width: 100%;" class="reveal"><span style="white-space: nowrap;">Planning portal included free</span> <span style="margin: 0 0.6em; opacity: 0.5;">&middot;</span> <span style="white-space: nowrap;">Evening entertainment from £595</span> <span style="margin: 0 0.6em; opacity: 0.5;">&middot;</span> <span style="white-space: nowrap;">£100 deposit to secure your date</span></p>
   </section>
 
   <!-- FOOTER -->

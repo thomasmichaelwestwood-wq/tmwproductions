@@ -28,7 +28,7 @@
 
     /* Intro band */
     .venues-intro {
-      background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%);
+      background: var(--purple-clarity);
       padding: 4.5rem 5% 1rem;
     }
     .venues-intro__inner {
@@ -246,6 +246,7 @@
     @media (max-width: 520px) { .more-venues__grid { grid-template-columns: 1fr; } }
   </style>
   <script src="js/analytics.js" defer></script>
+  <link rel="stylesheet" href="css/refresh.css" />
 </head>
 
 <body>
@@ -286,7 +287,6 @@
   <!-- ======================== PAGE HERO ======================== -->
   <section class="page-hero page-hero--venues" id="main-content">
     <div class="page-hero__content">
-      <span class="section__label" style="animation: fadeInDown 0.8s ease both;">Venues I Know Well</span>
       <h1 style="animation: fadeInUp 0.8s ease 0.2s both;">Recommended Venues</h1>
       <p style="max-width: 580px; opacity: 0.85; margin-top: 1rem; line-height: 1.8; animation: fadeInUp 0.8s ease 0.4s both;">
         Twenty-five years in, I've played most of the venues in this part of the world more times than I can count. These are the ones I know inside out, the rooms, the teams, and exactly how to make each one sing.
@@ -297,7 +297,6 @@
   <!-- ======================== INTRO ======================== -->
   <section class="venues-intro">
     <div class="venues-intro__inner reveal">
-      <span class="section__label">An Honest Guide</span>
       <p>
         There's no substitute for a DJ who has actually worked a room. Below is my genuine take on the venues I'm recommended at, what they're like, who they suit, and the practical things worth knowing before you book. I'll keep adding to this as I go.
       </p>
@@ -372,8 +371,7 @@
   <!-- ======================== MORE VENUES ======================== -->
   <section class="more-venues">
     <div class="container text-center">
-      <span class="section__label reveal">More To Come</span>
-      <h2 class="section__title reveal">Other Venues I Cover</h2>
+      <h2 class="section__title reveal">Other Venues <span class="tone">I Cover</span></h2>
       <p class="section__subtitle reveal">Full guides are on the way. In the meantime, here's where else you'll find me — tap through for DJ details at each.</p>
 
       <div class="more-venues__grid">
@@ -452,8 +450,7 @@
 
   <!-- ======================== CTA ======================== -->
   <section class="cta-banner">
-    <span class="section__label reveal">Got Your Venue?</span>
-    <h2 class="reveal">Let's Talk About Your Day</h2>
+    <h2 class="reveal">Let's Talk <span class="tone">About Your Day</span></h2>
     <p class="reveal">Tell me where you're getting married and I'll tell you exactly how I'd make the night yours.</p>
     <div class="reveal">
       <a href="contact.html" class="btn btn--primary">Check Your Date</a>

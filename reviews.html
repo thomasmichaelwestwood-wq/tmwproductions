@@ -149,7 +149,7 @@
     }
 
     .reviews-grid {
-      background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%);
+      background: var(--purple-clarity);
     }
 
     .reviews-grid__inner {
@@ -291,6 +291,7 @@
     .page-hero--reviews::before { background-image: url('images/QuornShootEdited-173.jpg'); }
   </style>
   <script src="js/analytics.js" defer></script>
+  <link rel="stylesheet" href="css/refresh.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -328,7 +329,6 @@
   <!-- PAGE HERO -->
   <section class="page-hero page-hero--reviews" id="main-content">
     <div class="page-hero__content">
-      <span class="section__label" style="animation: fadeInDown 0.8s ease both;">Reviews</span>
       <h1 style="animation: fadeInUp 0.8s ease 0.2s both;">What Real Clients Say — Wedding DJ Reviews</h1>
       <p style="max-width: 550px; opacity: 0.85; margin-top: 1rem; animation: fadeInUp 0.8s ease 0.4s both;">
         These are real people, sharing real experiences. Every single one of them trusted me with something important — and I'm incredibly proud of what they have to say.
@@ -372,8 +372,7 @@
   <!-- REVIEWS GRID -->
   <section class="reviews-grid">
     <div class="container">
-      <span class="section__label reveal">What People Say</span>
-      <h2 class="section__title reveal">Straight From the People Who Matter</h2>
+      <h2 class="section__title reveal">Straight From <span class="tone">the People Who Matter</span></h2>
 
       <div class="reviews-grid__inner" id="reviewsGrid">
 
@@ -475,8 +474,7 @@
   <!-- AWARD SECTION -->
   <section class="award-section">
     <div class="container">
-      <span class="section__label reveal">Recognition</span>
-      <h2 class="section__title reveal">The Awards That Mean Everything</h2>
+      <h2 class="section__title reveal">The Awards <span class="tone">That Mean Everything</span></h2>
       <p style="opacity: 0.75; max-width: 600px; margin: 0 auto 2rem;" class="reveal">Industry awards are voted on by real couples who trusted me with their wedding day. Two wins, both based on client votes.</p>
 
       <div style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap;">
@@ -498,8 +496,7 @@
 
   <!-- CTA -->
   <section class="cta-banner">
-    <span class="section__label reveal">Join the List</span>
-    <h2 class="reveal">Ready to Be the Next Happy Client?</h2>
+    <h2 class="reveal">Ready to Be <span class="tone">the Next Happy Client?</span></h2>
     <p class="reveal">Get in touch and let's start planning something you'll be raving about long after the night is over.</p>
     <div class="reveal">
       <a href="contact.html" class="btn btn--primary" style="margin-right: 1rem;">Book Now</a>
