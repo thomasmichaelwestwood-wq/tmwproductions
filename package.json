@@ -9,12 +9,20 @@
   "scripts": {
     "sync-suppliers": "node scripts/sync-from-jotform.js",
     "sync-gallery": "node scripts/sync-gallery.js",
-    "update-availability": "node scripts/update-availability.js"
+    "update-availability": "node scripts/update-availability.js",
+    "build:arc": "vite build arc-src"
   },
   "dependencies": {
     "nodemailer": "^6.9.0"
   },
   "devDependencies": {
-    "dotenv": "^17.3.1"
+    "@designcodeio/threeui": "^1.2.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "dotenv": "^17.3.1",
+    "gsap": "^3.15.1",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
   }
 }
