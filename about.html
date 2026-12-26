@@ -58,7 +58,7 @@
   </script>
   <style>
     .about-story {
-      background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%);
+      background: var(--purple-clarity);
     }
 
     .about-story__grid {
@@ -167,7 +167,7 @@
     }
 
     .credentials {
-      background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%);
+      background: var(--purple-clarity);
     }
 
     .credentials__grid {
@@ -270,6 +270,7 @@
     .page-hero--about::before { background-image: url('images/QuornShootEdited-173.jpg'); }
   </style>
   <script src="js/analytics.js" defer></script>
+  <link rel="stylesheet" href="css/refresh.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -307,7 +308,6 @@
   <!-- PAGE HERO -->
   <section class="page-hero page-hero--about" id="main-content">
     <div class="page-hero__content">
-      <span class="section__label" style="animation: fadeInDown 0.8s ease both;">About</span>
       <h1 style="animation: fadeInUp 0.8s ease 0.2s both;">Tom Westwood — Multi Award-Winning Wedding DJ in Leicester</h1>
       <p style="max-width: 550px; opacity: 0.85; margin-top: 1rem; animation: fadeInUp 0.8s ease 0.4s both;">
         25+ years behind the decks, multiple awards on the shelf, and a genuine passion for making people have the best night of their lives.
@@ -327,8 +327,7 @@
           <span><i class="fa-solid fa-trophy"></i></span>
           <span>TWIA 2024 &amp; IDO 2026 Award Winner</span>
         </div>
-        <span class="section__label">The Story</span>
-        <h2 class="section__title">More Than Just a DJ</h2>
+        <h2 class="section__title">More Than <span class="tone">Just a DJ</span></h2>
         <p style="opacity: 0.85; margin-bottom: 1.2rem;">
           I've been doing this since before most people had a mobile phone. What started as a passion for music and a love of seeing people enjoy themselves has turned into a 25-year career that I'm genuinely proud of.
         </p>
@@ -349,8 +348,7 @@
   <!-- VALUES -->
   <section class="about-values">
     <div class="container">
-      <span class="section__label reveal text-center" style="display: block;">How I Work</span>
-      <h2 class="section__title reveal text-center">What You Can Expect</h2>
+      <h2 class="section__title reveal text-center">What You <span class="tone">Can Expect</span></h2>
 
       <div class="about-values__grid">
         <div class="value-card reveal">
@@ -375,8 +373,7 @@
   <!-- CREDENTIALS -->
   <section class="credentials">
     <div class="container text-center">
-      <span class="section__label reveal">Trust & Credentials</span>
-      <h2 class="section__title reveal">You're in Safe Hands</h2>
+      <h2 class="section__title reveal">You're in <span class="tone">Safe Hands</span></h2>
 
       <div class="credentials__grid">
         <div class="credential-item reveal">
@@ -414,8 +411,7 @@
   <!-- TIMELINE -->
   <section class="timeline">
     <div class="container">
-      <span class="section__label reveal">The Journey</span>
-      <h2 class="section__title reveal">25 Years in the Making</h2>
+      <h2 class="section__title reveal">25 Years <span class="tone">in the Making</span></h2>
 
       <div class="timeline__list">
         <div class="timeline__item reveal">
@@ -459,10 +455,9 @@
   </section>
 
   <!-- Recommended Suppliers -->
-  <section style="background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%); padding: 5rem 5%; text-align: center;">
+  <section class="on-purple" style="background: var(--purple-clarity); padding: 5rem 5%; text-align: center;">
     <div style="max-width: 760px; margin: 0 auto;">
-      <span class="section__label reveal">Trusted by Me</span>
-      <h2 class="reveal" style="color: var(--white); margin-bottom: 1rem;">People I Recommend</h2>
+      <h2 class="reveal" style="color: var(--white); margin-bottom: 1rem;">People <span class="tone">I Recommend</span></h2>
       <p class="reveal" style="color: var(--purple-mist); font-size: 1.05rem; margin-bottom: 2.5rem;">
         Over the years I've worked alongside some incredible photographers, florists, venues and more. These are the suppliers I'd happily recommend to any couple or client — people I trust to deliver the same standard you'd expect from me.
       </p>
@@ -472,8 +467,7 @@
 
   <!-- CTA -->
   <section class="cta-banner">
-    <span class="section__label reveal">Let's Work Together</span>
-    <h2 class="reveal">Ready to Make Something Special?</h2>
+    <h2 class="reveal">Ready to Make <span class="tone">Something Special?</span></h2>
     <p class="reveal">Get in touch, let's have a chat about your event and how I can make it unforgettable.</p>
     <div class="reveal">
       <a href="contact.html" class="btn btn--primary" style="margin-right: 1rem;">Get in Touch</a>

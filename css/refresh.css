@@ -1,0 +1,155 @@
+/* =============================================
+   SITE REFRESH
+   Calm, large-scale layout shared by every page. Load it after the page's own <style>.
+   Colours and fonts come from style.css.
+============================================= */
+
+:root {
+  --canvas: #0d0014;
+  --black: #0d0014;
+  --tile: #1f0d2a;                       /* tile on the dark canvas */
+  --tile-on-purple: rgba(13, 0, 20, 0.3);
+  --radius-tile: 28px;
+  --radius-small: 16px;
+}
+@media (max-width: 600px) { :root { --radius-tile: 22px; } }
+
+/* --- Type --- */
+h2, .section__title { font-size: clamp(2.1rem, 4.6vw, 3.9rem); line-height: 1.1; text-wrap: balance; }
+.legal h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+p { text-wrap: pretty; }
+.tone { color: var(--purple-mist); }
+.section__title { max-width: 22ch; margin-inline: auto; text-align: center; }
+.section__subtitle { margin-inline: auto; text-align: center; }
+.about-story .section__title, .venue-split .section__title, .pb-save-section .section__title { margin-inline: 0; text-align: left; }
+.section__subtitle { font-size: clamp(1rem, 1.4vw, 1.15rem); }
+
+/* --- Page headers: words first, photo in its own frame below --- */
+.page-hero:not(.p2028-hero) {
+  display: flex; flex-direction: column; align-items: center;
+  gap: clamp(2.5rem, 5vw, 4rem);
+  padding: clamp(9rem, 15vw, 12rem) 5% clamp(3.5rem, 7vw, 6rem);
+  background: var(--canvas); text-align: center;
+}
+.page-hero:not(.p2028-hero)::before {
+  position: static; order: 2; width: 100%; max-width: 1200px; aspect-ratio: 2 / 1;
+  border-radius: var(--radius-tile);
+}
+.page-hero:not(.p2028-hero)::after { content: none; }
+.page-hero:not(.p2028-hero) .page-hero__content { max-width: 62rem; }
+.page-hero:not(.p2028-hero) h1 { font-size: clamp(2.5rem, 6vw, 5.2rem); line-height: 1.08; text-wrap: balance; }
+.page-hero:not(.p2028-hero) .page-hero__content p {
+  margin: 1.5rem auto 0 !important; font-size: clamp(1rem, 1.4vw, 1.15rem); max-width: 38rem !important;
+}
+.page-hero__content > div:has(> .btn) { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.9rem; }
+.page-hero__content .btn { margin-right: 0 !important; }
+/* No photo: pages where the task or the content itself should come first */
+.page-hero.page-hero--plain:not(.p2028-hero) { padding-bottom: clamp(2.5rem, 5vw, 4rem); }
+.page-hero.page-hero--plain:not(.p2028-hero)::before { content: none; }
+@media (max-width: 600px) { .page-hero:not(.p2028-hero)::before { aspect-ratio: 4 / 3; } }
+
+/* Header with the animated arc (source: arc-src) */
+.page-hero.arc-hero:not(.p2028-hero) { min-height: clamp(44rem, 100svh, 56rem); justify-content: flex-start; }
+.page-hero.arc-hero:not(.p2028-hero)::before { content: none; }
+.arc {
+  position: absolute; inset: 55% 0 auto; height: 100%; pointer-events: none; mix-blend-mode: screen;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 18%); mask-image: linear-gradient(to bottom, transparent, #000 18%);
+}
+
+/* A framed photo that sits between sections */
+.photo-tile { max-width: 1200px; margin: 0 auto; }
+.photo-tile img { width: 100%; height: auto; aspect-ratio: 2 / 1; object-fit: cover; border-radius: var(--radius-tile); }
+.photo-tile figcaption { margin-top: 0.8rem; font-size: 0.85rem; opacity: 0.75; text-align: right; }
+@media (max-width: 600px) { .photo-tile img { aspect-ratio: 4 / 3; } }
+
+/* --- Sections: flat colour, more space --- */
+section { padding-block: clamp(4.5rem, 8vw, 7.5rem); }
+.about-story, .credentials, .what-to-expect, .pricing-simple, .reviews-grid, .instagram-cta, .venues-intro, .venue-feature, .contact-main, .faq-guide, .pb-save-section, .cert-section { background: var(--purple-clarity); }
+.cta-banner { background: var(--canvas); }
+.cta-banner::before { content: none; }
+.cta-banner h2 { font-size: clamp(2.4rem, 6vw, 5rem); max-width: 18ch; margin-inline: auto; }
+.availability { background: var(--canvas); }
+
+/* --- Facts under the header --- */
+.award-strip { background: var(--canvas); padding: 0 5% clamp(3rem, 5vw, 4.5rem); }
+.award-strip__inner { gap: 1.2rem 3.5rem; flex-wrap: wrap; }
+.award-strip__item, .award-strip__item:hover { background: none; border: 0; box-shadow: none; padding: 0; backdrop-filter: none; -webkit-backdrop-filter: none; }
+.award-strip__divider { display: none; }
+.award-strip__icon { font-size: 1.5rem; }
+.award-strip__text span { font-size: 0.85rem; letter-spacing: 0.02em; opacity: 0.8; }
+
+/* --- Tiles: one shape everywhere --- */
+.tile, .package-card, .event-type-card, .pricing-simple__box, .credential-item, .value-card, .award-section__badge,
+.review-card, .score-card, .more-venue-card, .venue-facts, .venue-pricing, .tip-card, .venue-item, .pb-option-card,
+.supplier-card, .cert-card, .venue-setup {
+  border: 0 !important; border-radius: var(--radius-tile) !important; box-shadow: none !important;
+  background: var(--tile); backdrop-filter: none; -webkit-backdrop-filter: none;
+}
+.tile { padding: clamp(1.6rem, 3vw, 2.4rem); }
+.package-card, .event-type-card, .value-card, .pricing-simple__box { padding: clamp(1.7rem, 3vw, 2.6rem); }
+.about-story .tile, .credentials .credential-item, .pricing-simple__box, .reviews-grid .review-card, .cert-section .cert-card, .on-purple .tile,
+.on-purple .supplier-card, .on-purple .cert-card, .venue-facts, .venue-pricing, .checklist-tips .tip-card { background: var(--tile-on-purple); }
+.package-card--featured, .tile--featured { background: var(--purple-clarity) !important; }
+.package-card--featured .package-card__price, .tile--featured .price { color: var(--white); }
+.package-card--featured::before, .pb-option-card--featured::before { position: absolute; top: 1.5rem; right: 1.5rem; }
+.tile__flag { display: inline-block; margin-bottom: 0.9rem; }
+.package-card--featured::before, .pb-option-card--featured::before, .tile__flag {
+  padding: 0.4rem 0.9rem; border-radius: 50px;
+  background: var(--white); color: var(--purple-clarity); font-family: var(--font-body); font-size: 0.75rem; letter-spacing: 0.02em;
+}
+.award-section__badge::before, .award-section__badge::after, .about-story__image-wrap::after { content: none; }
+.event-type-card__icon, .cert-card__icon, .pb-feature__icon { border-radius: var(--radius-small); border: 0; }
+.about-story__img, .venue-feature__media, .gallery-item, .lightbox img { border-radius: var(--radius-tile); overflow: hidden; border: 0; }
+.more-venue-card { overflow: hidden; }
+.more-venue-card__logo picture { display: flex; height: 100%; align-items: center; justify-content: center; }
+.pricing-simple__tag, .venue-tag, .cert-card__download, .about-story__award-badge, .venue-feature__eyebrow, .pb-included__list li, .supplier-filters input[type="text"], .supplier-filters select, .cat-chip, .vibe__chip { border-radius: 50px; }
+
+.pb-included { background: var(--canvas); border: 0; }
+.pb-feature__mockup, .pb-save__mockup { border-radius: var(--radius-tile); background: var(--tile); box-shadow: none; }
+.gallery-masonry { column-gap: 1rem; }
+.gallery-masonry__item { margin-bottom: 1rem; border-radius: var(--radius-small); }
+
+/* --- Questions that open and close (js/main.js) --- */
+.faq-list { max-width: 800px; margin: 3rem auto 0; }
+.faq-item { border-bottom: 1px solid rgba(255, 255, 255, 0.16); }
+.faq-item__question {
+  display: flex; justify-content: space-between; align-items: center; gap: 1rem; width: 100%; padding: 1.5rem 0;
+  background: none; border: 0; color: var(--white); font-family: var(--font-body); font-size: 1.05rem; font-weight: 600; text-align: left;
+  cursor: pointer; transition: color var(--transition);
+}
+.faq-item__question:hover { color: var(--purple-mist); }
+.faq-item__icon { flex-shrink: 0; font-size: 1.2rem; color: var(--purple-mist); transition: transform var(--transition); }
+.faq-item.open .faq-item__icon { transform: rotate(45deg); }
+.faq-item.open i.faq-item__icon { transform: rotate(180deg); }
+.faq-item__answer { max-height: 0; overflow: hidden; visibility: hidden; transition: max-height 0.4s ease, padding 0.3s ease, visibility 0.4s; }
+.faq-item.open .faq-item__answer { max-height: 640px; padding-bottom: 1.5rem; visibility: visible; }
+.faq-item__answer p { opacity: 0.88; line-height: 1.8; }
+
+/* Accent text on purple needs a lighter tint to be readable */
+.on-purple, .about-story, .credentials, .what-to-expect, .pricing-simple, .reviews-grid, .instagram-cta, .venues-intro, .venue-feature, .contact-main, .faq-guide, .pb-save-section, .cert-section, .c-value, .c-tom,
+.p2028-intro, .p2028-changes, .p2028-pricing, .package-card--featured, .tile--featured { --purple-mist: #dcc3de; }
+.btn--primary:hover, .c-btn--primary:hover { background: #ead9ec; color: var(--purple-clarity); }
+
+/* Secondary text stays readable */
+.package-card__features li, .value-card__desc, .event-type-card__desc, .step__desc, .credential-item__desc { font-size: 0.95rem; opacity: 0.88; }
+.package-card__price-note, .pricing-simple__note { font-size: 0.88rem; opacity: 0.8; }
+.avail__note { color: var(--purple-mist); font-size: 0.85rem; letter-spacing: 0.02em; text-transform: none; }
+
+@media (hover: hover) {
+  .package-card:hover, .event-type-card:hover, .value-card:hover, .more-venue-card:hover { transform: translateY(-4px); background: #291338; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .package-card:hover, .event-type-card:hover, .value-card:hover, .more-venue-card:hover { transform: none; }
+}
+
+/* --- Phones --- */
+.credential-item { text-align: left; }
+.footer__contact p { opacity: 1; }
+@media (max-width: 600px) {
+  .award-strip__inner { flex-direction: column; align-items: flex-start; width: fit-content; max-width: 100%; margin-inline: auto; }
+  .award-strip__item { white-space: normal; }
+  .package-card--featured::before, .pb-option-card--featured::before { position: static; display: inline-block; margin-bottom: 1rem; }
+}
+
+.footer__contact a:not(.btn) { color: var(--white) !important; opacity: 0.85; } /* overrides an inline colour */
+.pb-options { padding-top: 3rem; }

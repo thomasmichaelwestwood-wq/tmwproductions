@@ -227,7 +227,7 @@
     }
 
     .what-to-expect {
-      background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%);
+      background: var(--purple-clarity);
       padding: 5rem 5%;
     }
 
@@ -273,6 +273,7 @@
     .page-hero--weddings::before { background-image: url('images/234869517_376895937373871_5136047450381745909_n_edited_edited.jpg'); }
   </style>
   <script src="js/analytics.js" defer></script>
+  <link rel="stylesheet" href="css/refresh.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -310,7 +311,6 @@
   <!-- PAGE HERO -->
   <section class="page-hero page-hero--weddings" id="main-content">
     <div class="page-hero__content">
-      <span class="section__label" style="animation: fadeInDown 0.8s ease both;">Weddings</span>
       <h1 style="animation: fadeInUp 0.8s ease 0.2s both;">Wedding DJ Leicester <br>&amp; Leicestershire</h1>
       <p style="max-width: 550px; opacity: 0.85; margin-top: 1rem; animation: fadeInUp 0.8s ease 0.4s both;">
         From the moment your guests arrive to the very last song of the night, I'll make sure every moment of your wedding day sounds exactly how it should, perfect.
@@ -359,8 +359,7 @@
   <!-- PRICING -->
   <section class="packages" id="pricing">
     <div class="container">
-      <span class="section__label reveal">Pricing</span>
-      <h2 class="section__title reveal">Pricing & What's Included</h2>
+      <h2 class="section__title reveal">Pricing <span class="tone">& What's Included</span></h2>
       <p class="section__subtitle reveal">Simple, transparent pricing. No hidden costs. A £100 deposit secures your date, and the balance is due no later than 7 days before your event.</p>
 
       <div class="packages__grid">
@@ -406,7 +405,7 @@
 
       </div>
 
-      <div class="reveal" style="max-width: 720px; margin: 2.5rem auto 0; border: 1px solid var(--purple-mist); background: rgba(186,141,189,0.08); padding: 1.4rem 1.7rem; text-align: center;">
+      <div class="tile reveal" style="max-width: 720px; margin: 2.5rem auto 0; text-align: center">
         <strong style="letter-spacing: 0.02em;">Booking for 2028?</strong>
         <span style="display: block; opacity: 0.85; margin-top: 0.5rem; line-height: 1.7;">
           2028 dates are <strong>£650</strong> for an evening and <strong>£1,200</strong> for a full day. <a href="2028.html" style="color: var(--purple-mist); text-decoration: underline;">See what's changing for 2028</a>.
@@ -418,8 +417,7 @@
   <!-- HOW IT WORKS -->
   <section class="what-to-expect">
     <div class="container text-center">
-      <span class="section__label reveal">The Process</span>
-      <h2 class="section__title reveal">Stress-Free From Start to Finish</h2>
+      <h2 class="section__title reveal">Stress-Free <span class="tone">From Start to Finish</span></h2>
       <p class="section__subtitle reveal">I handle everything — so you can focus on enjoying your day.</p>
 
       <div class="steps">
@@ -450,8 +448,7 @@
   <!-- VENUES -->
   <section class="venues" style="background: var(--black); padding: 5rem 5%;">
     <div class="container">
-      <span class="section__label reveal">Trusted Across Leicestershire</span>
-      <h2 class="section__title reveal">Venues I've Worked At</h2>
+      <h2 class="section__title reveal">Venues <span class="tone">I've Worked At</span></h2>
       <p class="section__subtitle reveal" style="margin: 0 auto;">I'm a recommended supplier at some of Leicestershire and the East Midlands' finest wedding venues — which means they trust me to deliver, every single time.</p>
       <div class="venues__list" style="margin-top: 2.5rem;">
         <a href="venues/prestwold-hall.html" class="venue-tag reveal">Prestwold Hall</a>
@@ -468,39 +465,38 @@
   </section>
 
   <!-- FAQ -->
-  <section style="background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%); padding: 5rem 5%;" id="faq">
+  <section class="on-purple" style="background: var(--purple-clarity); padding: 5rem 5%;" id="faq">
     <div class="container">
-      <span class="section__label reveal">Common Questions</span>
-      <h2 class="section__title reveal">Frequently Asked Questions</h2>
+      <h2 class="section__title reveal">Frequently Asked <span class="tone">Questions</span></h2>
 
       <div style="max-width: 800px; margin: 3rem auto 0; display: flex; flex-direction: column; gap: 1rem;">
 
-        <div style="background: rgba(186,141,189,0.08); border: 1px solid rgba(186,141,189,0.25); padding: 1.5rem;" class="reveal">
+        <div  class="tile reveal">
           <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.7rem;">How much does a wedding DJ cost in Leicester?</h3>
           <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7; margin: 0;">Evening only starts from £595 and all day hosting from £995. All prices are transparent — no hidden costs. A £100 deposit secures your date, and the balance is due no later than 7 days before your event. Get in touch for a personalised quote.</p>
         </div>
 
-        <div style="background: rgba(0,0,0,0.2); border: 1px solid rgba(186,141,189,0.15); padding: 1.5rem;" class="reveal">
+        <div  class="tile reveal">
           <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.7rem;">What's included in each option?</h3>
           <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7; margin: 0;">Both options include a professional sound system, full LED lighting rig, setup and breakdown, the online music planning portal, first dance coordination, and DJ hosting. All day hosting also includes ceremony music, wedding breakfast background music, cocktail hour, and full MC hosting throughout the day.</p>
         </div>
 
-        <div style="background: rgba(186,141,189,0.08); border: 1px solid rgba(186,141,189,0.25); padding: 1.5rem;" class="reveal">
+        <div  class="tile reveal">
           <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.7rem;">How long does a wedding DJ play for?</h3>
           <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7; margin: 0;">Evening sets typically run from around 7pm to midnight — approximately 5 hours of music. All day hosting covers the entire wedding day from guest arrival through to the last dance. Exact timings are agreed during the planning stage.</p>
         </div>
 
-        <div style="background: rgba(0,0,0,0.2); border: 1px solid rgba(186,141,189,0.15); padding: 1.5rem;" class="reveal">
+        <div  class="tile reveal">
           <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.7rem;">When should I book a wedding DJ?</h3>
           <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7; margin: 0;">As soon as you have your venue and date confirmed. Popular Saturday dates and summer weekends can book up 12–18 months in advance. Don't leave it too late, check my availability now.</p>
         </div>
 
-        <div style="background: rgba(186,141,189,0.08); border: 1px solid rgba(186,141,189,0.25); padding: 1.5rem;" class="reveal">
+        <div  class="tile reveal">
           <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.7rem;">Can a wedding DJ also act as an MC?</h3>
           <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7; margin: 0;">Absolutely. All day hosting includes complete MC and hosting services, guest announcements, coordinating with your venue team, managing the day's timeline, and keeping everything running smoothly so you and your guests can just enjoy your day.</p>
         </div>
 
-        <div style="background: rgba(0,0,0,0.2); border: 1px solid rgba(186,141,189,0.15); padding: 1.5rem;" class="reveal">
+        <div  class="tile reveal">
           <h3 style="font-size: 1rem; font-weight: 600; margin-bottom: 0.7rem;">If I request songs, will my DJ play them?</h3>
           <p style="font-size: 0.9rem; opacity: 0.8; line-height: 1.7; margin: 0;">Yes and requests are welcome. Add them through the online planning portal and your DJ will weave them in, using their professional judgement on when the moment's right to keep the floor full. If there's a track you <strong>really</strong> want to hear, mark it as a <strong>MUST PLAY</strong> in the portal, that's how you guarantee it gets played.</p>
         </div>
@@ -515,8 +511,7 @@
 
   <!-- CTA BANNER -->
   <section class="cta-banner">
-    <span class="section__label reveal">Ready to Book?</span>
-    <h2 class="reveal">Let's Make It Unforgettable</h2>
+    <h2 class="reveal">Let's Make It <span class="tone">Unforgettable</span></h2>
     <p class="reveal">Dates get booked up quickly — especially Saturdays and summer weekends. Get in touch now and let's make sure your date is still available.</p>
     <div class="reveal">
       <a href="contact.html" class="btn btn--primary" style="margin-right: 1rem;">Check Your Date</a>

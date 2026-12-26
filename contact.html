@@ -23,7 +23,7 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
   <style>
     .contact-main {
-      background: linear-gradient(158deg, #5c2568 0%, var(--purple-clarity) 46%, #34123c 100%);
+      background: var(--purple-clarity);
     }
 
     .contact-main__grid {
@@ -194,64 +194,6 @@
 
     .faq-section {
       background: var(--black);
-    }
-
-    .faq-list {
-      max-width: 800px;
-      margin: 3rem auto 0;
-    }
-
-    .faq-item {
-      border-bottom: 1px solid rgba(186,141,189,0.15);
-    }
-
-    .faq-item__question {
-      width: 100%;
-      background: none;
-      border: none;
-      color: var(--white);
-      font-family: var(--font-body);
-      font-size: 1rem;
-      font-weight: 600;
-      text-align: left;
-      padding: 1.5rem 0;
-      cursor: pointer;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 1rem;
-      transition: color var(--transition);
-    }
-
-    .faq-item__question:hover {
-      color: var(--purple-mist);
-    }
-
-    .faq-item__icon {
-      font-size: 1.2rem;
-      color: var(--purple-mist);
-      transition: transform var(--transition);
-      flex-shrink: 0;
-    }
-
-    .faq-item.open .faq-item__icon {
-      transform: rotate(45deg);
-    }
-
-    .faq-item__answer {
-      max-height: 0;
-      overflow: hidden;
-      transition: max-height 0.4s ease, padding 0.3s ease;
-    }
-
-    .faq-item.open .faq-item__answer {
-      max-height: 300px;
-      padding-bottom: 1.5rem;
-    }
-
-    .faq-item__answer p {
-      opacity: 0.75;
-      line-height: 1.8;
     }
 
     /* VIBE SELECTOR */
@@ -551,6 +493,7 @@
     .page-hero--contact::before { background-image: url('images/234869517_376895937373871_5136047450381745909_n_edited_edited.jpg'); }
   </style>
   <script src="js/analytics.js" defer></script>
+  <link rel="stylesheet" href="css/refresh.css" />
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -586,9 +529,8 @@
   </nav>
 
   <!-- PAGE HERO -->
-  <section class="page-hero page-hero--contact" id="main-content">
+  <section class="page-hero page-hero--plain page-hero--contact" id="main-content">
     <div class="page-hero__content">
-      <span class="section__label" style="animation: fadeInDown 0.8s ease both;">Get in Touch</span>
       <h1 style="animation: fadeInUp 0.8s ease 0.2s both;">Book a Wedding DJ in Leicester — Check Your Date</h1>
       <p style="max-width: 550px; opacity: 0.85; margin-top: 1rem; animation: fadeInUp 0.8s ease 0.4s both;">
         Fill in the form or drop me a message — whatever works for you. <strong style="color: var(--white);">I reply within 24 hours</strong>, and we'll start planning something great.
@@ -625,32 +567,32 @@
       <!-- INFO -->
       <div class="contact-info reveal-right">
 
-        <div class="reassurance-box" style="background: rgba(0,0,0,0.2); border: 1px solid rgba(186,141,189,0.15); padding: 1.5rem;">
+        <div class="tile reassurance-box" >
           <div style="font-family: var(--font-display); font-size: 1.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem;"><i class="fa-solid fa-tag" style="margin-right: 0.5rem;"></i>Simple, Clear Pricing</div>
           <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">Evening DJ from <strong style="color: var(--white);">£595</strong>, all-day hosting from <strong style="color: var(--white);">£995</strong>, no hidden extras, and a £100 deposit secures your date. <a href="weddings.html#pricing" style="color: var(--purple-mist); text-decoration: underline;">See what's included</a>.</p>
         </div>
 
-        <div class="reassurance-box" style="margin-top: 1rem; background: rgba(186,141,189,0.1); border: 1px solid rgba(186,141,189,0.25); padding: 1.5rem;">
+        <div class="tile reassurance-box" style="margin-top: 1rem">
           <div style="font-family: var(--font-display); font-size: 1.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem;"><i class="fa-solid fa-trophy" style="margin-right: 0.5rem;"></i>Multi Award-Winning</div>
           <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">TWIA 2024 Wedding DJ of the Year — East Midlands, voted entirely by real clients. IDO 2026 Best DJ — Midlands. Two industry awards and counting.</p>
         </div>
 
-        <div class="reassurance-box" style="margin-top: 1rem; background: rgba(0,0,0,0.2); border: 1px solid rgba(186,141,189,0.15); padding: 1.5rem;">
+        <div class="tile reassurance-box" style="margin-top: 1rem">
           <div style="font-family: var(--font-display); font-size: 1.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem;"><i class="fa-solid fa-shield-halved" style="margin-right: 0.5rem;"></i>Fully Insured</div>
           <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">£10,000,000 Public Liability Insurance via MDJN membership. Required by most venues — already covered.</p>
         </div>
 
-        <div class="reassurance-box" style="margin-top: 1rem; background: rgba(186,141,189,0.1); border: 1px solid rgba(186,141,189,0.25); padding: 1.5rem;">
+        <div class="tile reassurance-box" style="margin-top: 1rem">
           <div style="font-family: var(--font-display); font-size: 1.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem;"><i class="fa-solid fa-calendar-check" style="margin-right: 0.5rem;"></i>Free Planning Portal</div>
           <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">Once booked, you get free access to an online planning portal — build your playlist, set your timeline, and leave notes at your own pace.</p>
         </div>
 
-        <div class="reassurance-box" style="margin-top: 1rem; background: rgba(0,0,0,0.2); border: 1px solid rgba(186,141,189,0.15); padding: 1.5rem;">
+        <div class="tile reassurance-box" style="margin-top: 1rem">
           <div style="font-family: var(--font-display); font-size: 1.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem;"><i class="fa-solid fa-location-dot" style="margin-right: 0.5rem;"></i>Leicester & East Midlands</div>
           <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">Based in Leicestershire, covering Leicester, Loughborough, Hinckley, Market Harborough and across the East Midlands.</p>
         </div>
 
-        <div class="reassurance-box" style="margin-top: 1rem; background: rgba(186,141,189,0.1); border: 1px solid rgba(186,141,189,0.25); padding: 1.5rem;">
+        <div class="tile reassurance-box" style="margin-top: 1rem">
           <div style="font-family: var(--font-display); font-size: 1.2rem; letter-spacing: 0.1em; margin-bottom: 0.8rem;"><i class="fa-solid fa-share-nodes" style="margin-right: 0.5rem;"></i>Find Me Online</div>
           <p style="font-size: 0.85rem; opacity: 0.8; line-height: 1.7;">
             <a href="https://www.facebook.com/tmwproductionsuk/" target="_blank" style="display: block; margin-bottom: 0.4rem; color: inherit;">Facebook — @tmwproductionsuk</a>
@@ -667,8 +609,7 @@
   <section class="book-call">
     <div class="book-call__inner">
       <div class="book-call__header reveal">
-        <span class="section__label">Prefer to Talk?</span>
-        <h2 class="section__title">Book a Free Enquiry Call</h2>
+        <h2 class="section__title">Book a Free <span class="tone">Enquiry Call</span></h2>
         <p style="max-width: 560px; margin: 0 auto; opacity: 0.75;">Rather than filling in a form, pick a time that suits you and we'll have a quick 30-minute chat about your event — no pressure, no obligation.</p>
       </div>
       <div class="book-call__embed reveal">
@@ -686,8 +627,7 @@
   <!-- FAQ -->
   <section class="faq-section">
     <div class="container">
-      <span class="section__label reveal">FAQ</span>
-      <h2 class="section__title reveal">Common Questions</h2>
+      <h2 class="section__title reveal">Common <span class="tone">Questions</span></h2>
 
       <div class="faq-list">
 
