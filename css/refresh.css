@@ -11,8 +11,13 @@
   --tile-on-purple: rgba(13, 0, 20, 0.3);
   --radius-tile: 28px;
   --radius-small: 16px;
+  --star-gold: #FFD700;                  /* review stars, every page */
 }
 @media (max-width: 600px) { :root { --radius-tile: 22px; } }
+
+/* --- Review stars: one gold style site-wide --- */
+.review-stars { color: var(--star-gold); letter-spacing: 0.3em; font-size: 1.25rem; line-height: 1; }
+.review-stars--inline { font-size: 0.9rem; letter-spacing: 0.1em; margin-left: 0.35em; white-space: nowrap; }
 
 /* --- Type --- */
 h2, .section__title { font-size: clamp(2.1rem, 4.6vw, 3.9rem); line-height: 1.1; text-wrap: balance; }

@@ -242,12 +242,22 @@
       text-align: center;
     }
 
+    .steps { list-style: none; padding: 0; }
+
     .step__number {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 2.75rem;
+      height: 2.75rem;
+      border-radius: 50%;
+      border: 1px solid rgba(186,141,189,0.7);
+      background: var(--tile-on-purple);
+      color: var(--white, #fff);
       font-family: var(--font-display);
-      font-size: 4rem;
-      color: rgba(186,141,189,0.3);
+      font-size: 1.15rem;
       line-height: 1;
-      margin-bottom: 0.5rem;
+      margin-bottom: 1rem;
     }
 
     .step__title {
@@ -347,7 +357,7 @@
   <section style="background: var(--black); padding: 3.5rem 5% 3rem;">
     <div class="container text-center">
       <div style="max-width: 720px; margin: 0 auto;">
-        <div class="reveal" style="color: var(--purple-mist); letter-spacing: 0.3em; margin-bottom: 1rem;">★ ★ ★ ★ ★</div>
+        <div class="reveal review-stars" style="margin-bottom: 1.1rem;" role="img" aria-label="Five stars">★ ★ ★ ★ ★</div>
         <p style="font-size: clamp(1.15rem, 1.9vw, 1.4rem); opacity: 0.95; line-height: 1.7; margin-bottom: 1rem;" class="reveal">
           "We couldn't have asked for a better DJ for our wedding. From start to finish, Tom created the perfect atmosphere for every part of our day."
         </p>
@@ -420,28 +430,28 @@
       <h2 class="section__title reveal">Stress-Free <span class="tone">From Start to Finish</span></h2>
       <p class="section__subtitle reveal">I handle everything — so you can focus on enjoying your day.</p>
 
-      <div class="steps">
-        <div class="step reveal">
-          <div class="step__number">01</div>
+      <ol class="steps">
+        <li class="step reveal">
+          <div class="step__number" aria-hidden="true">1</div>
           <div class="step__title">Get in Touch</div>
           <p class="step__desc">Check your date is available and have a chat about what you're looking for.</p>
-        </div>
-        <div class="step reveal reveal-delay-1">
-          <div class="step__number">02</div>
+        </li>
+        <li class="step reveal reveal-delay-1">
+          <div class="step__number" aria-hidden="true">2</div>
           <div class="step__title">Secure Your Date</div>
           <p class="step__desc">A £100 deposit locks in your date so you can stop worrying about it.</p>
-        </div>
-        <div class="step reveal reveal-delay-2">
-          <div class="step__number">03</div>
+        </li>
+        <li class="step reveal reveal-delay-2">
+          <div class="step__number" aria-hidden="true">3</div>
           <div class="step__title">Plan Together</div>
           <p class="step__desc">Use my online planning portal to build your perfect playlist and timeline at your own pace.</p>
-        </div>
-        <div class="step reveal reveal-delay-3">
-          <div class="step__number">04</div>
+        </li>
+        <li class="step reveal reveal-delay-3">
+          <div class="step__number" aria-hidden="true">4</div>
           <div class="step__title">Enjoy the Day</div>
           <p class="step__desc">Leave it all with me. I'll keep the dance floor moving and the night running perfectly.</p>
-        </div>
-      </div>
+        </li>
+      </ol>
     </div>
   </section>
 
