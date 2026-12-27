@@ -167,13 +167,13 @@
     .c-quote {
       background: var(--canvas);
       position: relative; overflow: hidden;
-      padding: clamp(6rem, 12vw, 10rem) 6%;
+      padding: clamp(6rem, 12vw, 10rem) 6% clamp(2.5rem, 4vw, 3.5rem);
       text-align: center;
     }
     .c-quote__inner { position: relative; z-index: 2; max-width: 900px; margin: 0 auto; }
     .c-quote__mark { font-family: var(--font-display); font-size: 5rem; line-height: 0.5; color: var(--purple-mist); opacity: 0.5; display: block; margin-bottom: 1rem; }
     .c-quote__text { font-family: var(--font-display); font-size: clamp(1.8rem, 3.6vw, 3rem); line-height: 1.25; margin-bottom: 1.8rem; }
-    .c-quote__by { font-family: var(--font-body); font-size: 0.8rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--purple-mist); }
+    .c-quote__by { font-family: var(--font-body); font-size: 0.95rem; color: var(--purple-mist); }
     .c-quote__stars { color: var(--purple-mist); margin-bottom: 1.4rem; letter-spacing: 0.3em; }
 
     /* ---------- MEET TOM ---------- */
@@ -375,7 +375,7 @@
 
   <!-- VENUE ENDORSEMENT -->
   <style>
-    .c-venue { background: var(--canvas); padding: clamp(3.5rem, 7vw, 6rem) 6%; }
+    .c-venue { background: var(--canvas); padding: 0 6% clamp(5rem, 9vw, 7.5rem); }
     .c-venue__card {
       max-width: 920px; margin: 0 auto; display: flex; gap: clamp(1.5rem, 4vw, 3rem); align-items: center;
       background: var(--tile); border-radius: var(--radius-tile); padding: clamp(1.6rem, 3.5vw, 2.8rem);
@@ -384,12 +384,12 @@
       flex: 0 0 auto; width: clamp(150px, 22vw, 200px); height: auto; object-fit: contain;
     }
     .c-venue__eyebrow {
-      font-family: var(--font-body); font-size: 0.72rem; letter-spacing: 0.18em; text-transform: uppercase;
-      color: var(--purple-mist); margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;
+      font-family: var(--font-body); font-size: 0.95rem; font-weight: 500;
+      color: var(--purple-mist); margin-bottom: 0.9rem; display: flex; align-items: center; gap: 0.5rem;
     }
     .c-venue__quote {
-      font-family: var(--font-body); font-size: clamp(1rem, 1.6vw, 1.15rem); font-style: italic;
-      line-height: 1.75; color: rgba(255,255,255,0.92); margin: 0 0 1.4rem;
+      font-family: var(--font-body); font-size: clamp(1.05rem, 1.7vw, 1.25rem);
+      line-height: 1.7; color: rgba(255,255,255,0.95); margin: 0 0 1.4rem;
     }
     .c-venue__by { font-family: var(--font-body); font-size: 0.9rem; color: var(--white); margin-bottom: 0.5rem; }
     .c-venue__by strong { font-weight: 600; }
@@ -410,7 +410,7 @@
     <div class="c-venue__card c-reveal">
       <img src="images/prestwold-hall-logo.png" alt="Prestwold Hall" class="c-venue__logo" loading="lazy" width="200" height="142">
       <div>
-        <div class="c-venue__eyebrow"><i class="fa-solid fa-building-columns"></i> Recommended by the Venue</div>
+        <div class="c-venue__eyebrow">Recommended by the venue</div>
         <p class="c-venue__quote">"Tom has been on our recommended suppliers list at Prestwold Hall and The Barns for many years, and it's easy to see why. He's friendly, professional and always delivers, reading the room brilliantly so the dance floor is packed from start to finish. Couples and guests love him, and we love working with him. Highly recommended!"</p>
         <div class="c-venue__by"><strong>Emma Kirtland</strong> · General Manager</div>
         <a href="https://prestwold-hall.com/" target="_blank" rel="noopener" class="c-venue__link">Visit Prestwold Hall <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
