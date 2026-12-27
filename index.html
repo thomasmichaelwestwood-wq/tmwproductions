@@ -96,6 +96,21 @@
 
     /* ---------- PHOTO + FACTS ---------- */
     .c-proof { background: var(--canvas); }
+    .c-proof .c-facts { margin-top: 0; }
+
+    /* Hero photo: darkened where the words sit, open lower down where the arc runs through it */
+    .c-hero--photo { isolation: isolate; }
+    .c-hero__photo { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 45%; }
+    .c-hero__shade {
+      position: absolute; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        linear-gradient(to bottom, rgba(13,0,20,0.94) 0%, rgba(13,0,20,0.82) 32%, rgba(13,0,20,0.42) 62%, rgba(13,0,20,0.55) 82%, var(--canvas) 100%),
+        radial-gradient(ellipse 70% 45% at 50% 28%, rgba(13,0,20,0.55), transparent 70%);
+    }
+    .c-hero--photo .arc { z-index: 1; inset: 37% 0 auto; }
+    @media (max-width: 600px) { .c-hero--photo .arc { inset: 38% 0 auto; } }
+    .c-hero__credit { position: absolute; z-index: 2; right: 5%; bottom: 1.2rem; margin: 0; font-size: 0.75rem; opacity: 0.7; }
+    .c-hero__credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
     .c-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem clamp(2rem, 6vw, 5rem); max-width: 1200px; margin: clamp(2.5rem, 5vw, 4rem) auto 0; text-align: center; }
     .c-facts b { display: block; font-family: var(--font-display); font-weight: normal; font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1.15; color: var(--purple-mist); }
     .c-prices { margin: 2.2rem auto 0; text-align: center; }
@@ -318,7 +333,9 @@
   </nav>
 
   <!-- HERO -->
-  <section class="page-hero arc-hero" id="c-main">
+  <section class="page-hero arc-hero c-hero--photo" id="c-main">
+    <img class="c-hero__photo" src="images/hero-dance.jpg" width="1086" height="724" alt="Wedding guests dancing under purple lights" fetchpriority="high">
+    <div class="c-hero__shade" aria-hidden="true"></div>
     <div class="arc" id="hero-arc" aria-hidden="true"></div>
     <div class="page-hero__content">
       <h1 class="c-hero__title">Your dance&nbsp;floor, <span class="tone">in safe hands</span></h1>
@@ -328,6 +345,7 @@
         <a href="weddings.html" class="btn btn--outline">See How It Works</a>
       </div>
     </div>
+    <p class="c-hero__credit">Photo: <a href="https://www.instagram.com/thomasbone.photo/" target="_blank" rel="noopener">@thomasbone.photo</a></p>
   </section>
 
   <!-- MEET TOM -->
@@ -342,10 +360,6 @@
 
   <!-- PHOTO + FACTS -->
   <section class="c-proof">
-    <figure class="photo-tile">
-      <img src="images/hero-dance.jpg" width="1086" height="724" alt="Wedding guests dancing under purple lights">
-      <figcaption>Photo: <a href="https://www.instagram.com/thomasbone.photo/" target="_blank" rel="noopener">@thomasbone.photo</a></figcaption>
-    </figure>
     <ul class="c-facts">
       <li><b>90+</b> five-star reviews</li>
       <li><b>25+ years</b> behind the decks</li>
