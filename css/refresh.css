@@ -29,6 +29,50 @@ p { text-wrap: pretty; }
 .about-story .section__title, .venue-split .section__title, .pb-save-section .section__title { margin-inline: 0; text-align: left; }
 .section__subtitle { font-size: clamp(1rem, 1.4vw, 1.15rem); }
 
+/* --- Type roles: Bitcheese is the signature, kept for page headlines, section titles
+       and a few large display moments. Small titles, labels, figures and quotes use Gotham.
+       "body" lifts specificity above page <style> blocks that load after this file. --- */
+body h3, body h4,
+body .t-label,
+body .award-strip__text strong, body .footer__heading, body .service-card__title,
+body .step__title, body .package-card__name, body .package-card--featured::before,
+body .pb-intro__eyebrow, body .pb-feature__label, body .pb-feature__title, body .pb-included__title,
+body .pb-option-card__eyebrow, body .pb-option-card__title, body .pb-option-card--featured::before,
+body .cert-card__title, body .credential-item__title, body .value-card__title,
+body .event-type-card__title, body .tip-card__title, body .step-row__title,
+body .venue-item__name, body .more-venue-card__name, body .p2028-price__name,
+body .datecheck__title, body .form-submit {
+  font-family: var(--font-body);
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  line-height: 1.35;
+}
+body h3, body h4, body .t-label, body .service-card__title, body .step__title, body .package-card__name,
+body .pb-feature__title, body .pb-included__title, body .pb-option-card__title, body .cert-card__title,
+body .credential-item__title, body .value-card__title, body .event-type-card__title, body .tip-card__title,
+body .step-row__title, body .venue-item__name, body .more-venue-card__name, body .p2028-price__name,
+body .datecheck__title { font-size: clamp(0.95rem, 1.1vw, 1.05rem); }
+
+body .t-figure,
+body .c-facts b, body .stat__number, body .score-card__number, body .avail__year,
+body .package-card__price, body .p2028-price__amount, body .pricing-simple__price,
+body .venue-pricing__amount, body .timeline__year, body .step-row__number, body .step__number,
+body .testimonial-card__avatar {
+  font-family: var(--font-body);
+  font-weight: 300;
+  letter-spacing: -0.02em;
+  font-variant-numeric: lining-nums;
+}
+
+body .c-quote__text {
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: clamp(1.35rem, 2.4vw, 2rem);
+  line-height: 1.55;
+  letter-spacing: 0;
+}
+
 /* --- Page headers: words first, photo in its own frame below --- */
 .page-hero:not(.p2028-hero) {
   display: flex; flex-direction: column; align-items: center;
