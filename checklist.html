@@ -282,6 +282,59 @@
     </div>
   </section>
 
+  <!-- ======================== ENGAGEMENT SEASON (shown 15 Dec to 31 Jan) ======================== -->
+  <section class="engaged-season on-purple" id="engaged" hidden>
+    <div class="container">
+      <div class="text-center">
+        <h2 class="section__title reveal">Engaged over Christmas? <span class="tone">Congratulations.</span></h2>
+        <p class="section__subtitle reveal" style="max-width: 640px;">Over the next few weeks your phone will fill up with wedding fairs, adverts and suppliers telling you that you need them, right now. You don't. Here's my honest advice.</p>
+      </div>
+      <div class="engaged-season__grid">
+        <div class="tile reveal">
+          <h3 class="engaged-season__title">Enjoy it first</h3>
+          <p>Nothing needs booking this week. Tell people, celebrate, and have a few evenings where nobody mentions a seating plan.</p>
+        </div>
+        <div class="tile reveal">
+          <h3 class="engaged-season__title">Ignore the panic</h3>
+          <p>Good suppliers don't need to rush you. If someone's pushing a deadline the week after you got engaged, that tells you something.</p>
+        </div>
+        <div class="tile reveal">
+          <h3 class="engaged-season__title">Money, date, venue</h3>
+          <p>In that order. Most suppliers can only check a date once you've got a venue, so that's the time to start talking to them, not before.</p>
+        </div>
+        <div class="tile reveal">
+          <h3 class="engaged-season__title">You might not need a&nbsp;DJ</h3>
+          <p>A small daytime do can be perfect with a good playlist and a decent speaker. Not sure what you need? Ask me and I'll tell you straight.</p>
+        </div>
+        <div class="tile reveal">
+          <h3 class="engaged-season__title">Ask better questions</h3>
+          <p>When you do start talking to suppliers, ask what's included, what happens if they're ill, and to see real nights rather than stock photos. The answers tell you more than the price.</p>
+        </div>
+        <div class="tile tile--featured reveal">
+          <h3 class="engaged-season__title">Want a second opinion?</h3>
+          <p>Venue, budget, music, anything. Ask me. No sales pitch, and no obligation to book.</p>
+          <a href="contact.html" class="btn btn--primary" style="margin-top: 1.2rem;">Ask me a question</a>
+        </div>
+      </div>
+    </div>
+  </section>
+  <style>
+    .engaged-season { background: var(--purple-clarity); }
+    .engaged-season__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; max-width: 1100px; margin: 3rem auto 0; }
+    .engaged-season__title { margin-bottom: 0.8rem; } /* small-title style comes from refresh.css */
+    .engaged-season .tile--featured { background: var(--canvas) !important; }
+    .engaged-season .tile p { font-size: 0.98rem; line-height: 1.7; opacity: 0.92; margin: 0; }
+    @media (max-width: 900px) { .engaged-season__grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 600px) { .engaged-season__grid { grid-template-columns: 1fr; } }
+  </style>
+  <script>
+    // Engagement season: show from 15 December to 31 January, every year.
+    (function () {
+      var now = new Date(), m = now.getMonth(), d = now.getDate();
+      if ((m === 11 && d >= 15) || m === 0) document.getElementById('engaged').hidden = false;
+    })();
+  </script>
+
   <!-- ======================== THREE STEPS ======================== -->
   <section class="steps-guide">
     <div class="container text-center">

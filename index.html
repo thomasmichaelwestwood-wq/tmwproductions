@@ -565,6 +565,15 @@
       var dismiss  = document.getElementById('promoDismiss');
       var cta      = document.getElementById('promoCta');
 
+      // Engagement season (15 Dec to 31 Jan): honest advice instead of the 2028 card.
+      var now = new Date(), mo = now.getMonth();
+      if ((mo === 11 && now.getDate() >= 15) || mo === 0) {
+        KEY = 'tmw_promo_engaged_' + (mo === 11 ? now.getFullYear() : now.getFullYear() - 1);
+        document.getElementById('promoTitle').innerHTML = 'Engaged over <span>Christmas?</span>';
+        overlay.querySelector('.promo-modal__text').textContent = "Congratulations. Before anyone tells you what you need, here's my honest advice for the first few weeks.";
+        if (cta) { cta.href = 'checklist.html#engaged'; cta.textContent = 'Read my honest advice'; }
+      }
+
       var seen;
       try { seen = localStorage.getItem(KEY); } catch (e) { seen = null; }
       if (seen) return;
