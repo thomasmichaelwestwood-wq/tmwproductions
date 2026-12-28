@@ -283,55 +283,123 @@
   </section>
 
   <!-- ======================== ENGAGEMENT SEASON (shown 15 Dec to 31 Jan) ======================== -->
-  <section class="engaged-season on-purple" id="engaged" hidden>
+  <section class="engaged-season engaged-season--light" id="engaged" hidden>
     <div class="container">
       <div class="text-center">
         <h2 class="section__title reveal">Engaged over Christmas? <span class="tone">Congratulations.</span></h2>
         <p class="section__subtitle reveal" style="max-width: 640px;">Over the next few weeks your phone will fill up with wedding fairs, adverts and suppliers telling you that you need them, right now. You don't. Here's my honest advice.</p>
       </div>
-      <div class="engaged-season__grid">
-        <div class="tile reveal">
+    </div>
+
+    <!-- Swipeable shelf: native horizontal scroll with snap; arrows on mouse devices -->
+    <div class="engaged-shelf reveal">
+      <div class="engaged-shelf__track" id="engagedTrack" tabindex="0" role="region" aria-label="Advice for newly engaged couples">
+        <article class="tile">
           <h3 class="engaged-season__title">Enjoy it first</h3>
           <p>Nothing needs booking this week. Tell people, celebrate, and have a few evenings where nobody mentions a seating plan.</p>
-        </div>
-        <div class="tile reveal">
+        </article>
+        <article class="tile">
           <h3 class="engaged-season__title">Ignore the panic</h3>
           <p>Good suppliers don't need to rush you. If someone's pushing a deadline the week after you got engaged, that tells you something.</p>
-        </div>
-        <div class="tile reveal">
+        </article>
+        <article class="tile">
           <h3 class="engaged-season__title">Money, date, venue</h3>
           <p>In that order. Most suppliers can only check a date once you've got a venue, so that's the time to start talking to them, not before.</p>
-        </div>
-        <div class="tile reveal">
+        </article>
+        <article class="tile">
           <h3 class="engaged-season__title">You might not need a&nbsp;DJ</h3>
           <p>A small daytime do can be perfect with a good playlist and a decent speaker. Not sure what you need? Ask me and I'll tell you straight.</p>
-        </div>
-        <div class="tile reveal">
+        </article>
+        <article class="tile">
           <h3 class="engaged-season__title">Ask better questions</h3>
           <p>When you do start talking to suppliers, ask what's included, what happens if they're ill, and to see real nights rather than stock photos. The answers tell you more than the price.</p>
-        </div>
-        <div class="tile tile--featured reveal">
+        </article>
+        <article class="tile tile--featured">
           <h3 class="engaged-season__title">Want a second opinion?</h3>
           <p>Venue, budget, music, anything. Ask me. No sales pitch, and no obligation to book.</p>
-          <a href="contact.html" class="btn btn--primary" style="margin-top: 1.2rem;">Ask me a question</a>
-        </div>
+          <a href="contact.html" class="btn btn--primary">Ask me a question</a>
+        </article>
+      </div>
+      <div class="engaged-shelf__nav">
+        <button type="button" class="engaged-shelf__btn" id="engagedPrev" aria-label="Previous tips" aria-controls="engagedTrack">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="engaged-shelf__btn" id="engagedNext" aria-label="More tips" aria-controls="engagedTrack">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
       </div>
     </div>
   </section>
   <style>
     .engaged-season { background: var(--purple-clarity); }
-    .engaged-season__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; max-width: 1100px; margin: 3rem auto 0; }
+    /* Shelf lines up with the 1100px content column, then runs to the screen edge */
+    .engaged-shelf { --edge: max(5vw, calc((100vw - 1100px) / 2)); margin-top: 3rem; margin-inline: calc(50% - 50vw); } /* full screen width */
+    .engaged-shelf__track {
+      display: flex; gap: 1.2rem; overflow-x: auto; overscroll-behavior-x: contain;
+      scroll-snap-type: x mandatory; scroll-padding-inline: var(--edge);
+      padding: 0.4rem var(--edge) 1.2rem; scrollbar-width: none;
+    }
+    .engaged-shelf__track::-webkit-scrollbar { display: none; }
+    .engaged-shelf__track:focus-visible { outline: 2px solid var(--purple-mist); outline-offset: 4px; border-radius: var(--radius-tile); }
+    .engaged-shelf__track > .tile {
+      flex: 0 0 clamp(260px, 28vw, 340px); scroll-snap-align: start; /* equal heights come from the row */
+      display: flex; flex-direction: column;
+    }
     .engaged-season__title { margin-bottom: 0.8rem; } /* small-title style comes from refresh.css */
-    .engaged-season .tile--featured { background: var(--canvas) !important; }
     .engaged-season .tile p { font-size: 0.98rem; line-height: 1.7; opacity: 0.92; margin: 0; }
-    @media (max-width: 900px) { .engaged-season__grid { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 600px) { .engaged-season__grid { grid-template-columns: 1fr; } }
+    .engaged-season .tile--featured { background: var(--canvas) !important; }
+    .engaged-season .tile--featured .btn { margin-top: auto; align-self: flex-start; }
+    .engaged-season .tile--featured p { margin-bottom: 1.4rem; }
+    .engaged-shelf__nav { display: none; justify-content: flex-end; gap: 0.6rem; padding-inline: var(--edge); }
+    .engaged-shelf__btn {
+      width: 44px; height: 44px; border-radius: 50%; border: 0; cursor: pointer;
+      display: grid; place-items: center; color: var(--white); background: rgba(13, 0, 20, 0.35);
+      transition: background 0.2s ease, opacity 0.2s ease, transform 0.15s ease;
+    }
+    .engaged-shelf__btn:hover { background: rgba(13, 0, 20, 0.6); }
+    .engaged-shelf__btn:active { transform: scale(0.95); }
+    .engaged-shelf__btn:focus-visible { outline: 2px solid var(--white); outline-offset: 2px; }
+    .engaged-shelf__btn:disabled { opacity: 0.35; cursor: default; }
+    /* Arrows only where there's a mouse; touch screens swipe */
+    @media (hover: hover) and (pointer: fine) { .engaged-shelf__nav { display: flex; } }
+    @media (max-width: 600px) { .engaged-shelf__track > .tile { flex-basis: 78vw; } }
+    @media (prefers-reduced-motion: reduce) { .engaged-shelf__track { scroll-behavior: auto; } }
+    /* Light version: white section, Purple Clarity tiles */
+    .engaged-season--light { background: #ffffff; color: #2d2d2d; }
+    .engaged-season--light .section__title { color: var(--purple-clarity); }
+    .engaged-season--light .section__title .tone { color: #9b5fa6; } /* Purple Mist is too pale on white */
+    .engaged-season--light .section__subtitle { color: #2d2d2d; opacity: 1; }
+    .engaged-season--light .tile { background: var(--purple-clarity) !important; color: var(--white); }
+    .engaged-season--light .tile--featured { background: var(--canvas) !important; }
+    .engaged-season--light .engaged-shelf__btn { background: var(--purple-clarity); color: var(--white); }
+    .engaged-season--light .engaged-shelf__btn:hover { background: #5c2467; }
+    .engaged-season--light .engaged-shelf__btn:focus-visible,
+    .engaged-season--light .engaged-shelf__track:focus-visible { outline-color: var(--purple-clarity); }
   </style>
   <script>
     // Engagement season: show from 15 December to 31 January, every year.
     (function () {
       var now = new Date(), m = now.getMonth(), d = now.getDate();
       if ((m === 11 && d >= 15) || m === 0) document.getElementById('engaged').hidden = false;
+
+      // Shelf arrows: move one card at a time; grey out at either end.
+      var track = document.getElementById('engagedTrack');
+      var prev = document.getElementById('engagedPrev'), next = document.getElementById('engagedNext');
+      if (!track || !prev || !next) return;
+      var smooth = !window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function step() {
+        var card = track.querySelector('.tile');
+        return card ? card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap || 0) : 300;
+      }
+      function update() {
+        prev.disabled = track.scrollLeft <= 4;
+        next.disabled = track.scrollLeft + track.clientWidth >= track.scrollWidth - 4;
+      }
+      prev.addEventListener('click', function () { track.scrollBy({ left: -step(), behavior: smooth ? 'smooth' : 'auto' }); });
+      next.addEventListener('click', function () { track.scrollBy({ left: step(), behavior: smooth ? 'smooth' : 'auto' }); });
+      track.addEventListener('scroll', update, { passive: true });
+      window.addEventListener('resize', update);
+      update();
     })();
   </script>
 
