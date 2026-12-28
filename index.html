@@ -467,23 +467,23 @@
             <span class="avail__stat" id="avail-2026-stat"><strong>100%</strong> booked</span>
           </div>
           <div class="avail__track"><div class="avail__fill" id="avail-2026-fill" style="--pct: 100%"></div></div>
-          <p class="avail__note" id="avail-2026-note">Almost fully booked — contact immediately</p>
+          <p class="avail__note" id="avail-2026-note">Fully booked</p>
         </div>
         <div class="avail__row">
           <div class="avail__meta">
             <span class="avail__year">2027</span>
-            <span class="avail__stat" id="avail-2027-stat"><strong>90%</strong> booked</span>
+            <span class="avail__stat" id="avail-2027-stat"><strong>100%</strong> booked</span>
           </div>
-          <div class="avail__track"><div class="avail__fill" id="avail-2027-fill" style="--pct: 90%"></div></div>
-          <p class="avail__note" id="avail-2027-note">Almost fully booked — contact immediately</p>
+          <div class="avail__track"><div class="avail__fill" id="avail-2027-fill" style="--pct: 100%"></div></div>
+          <p class="avail__note" id="avail-2027-note">Fully booked</p>
         </div>
         <div class="avail__row">
           <div class="avail__meta">
             <span class="avail__year">2028</span>
-            <span class="avail__stat" id="avail-2028-stat"><strong>0%</strong> booked</span>
+            <span class="avail__stat" id="avail-2028-stat"><strong>3%</strong> booked</span>
           </div>
-          <div class="avail__track"><div class="avail__fill" id="avail-2028-fill" style="--pct: 0%"></div></div>
-          <p class="avail__note" id="avail-2028-note">Now open — be first to secure your date</p>
+          <div class="avail__track"><div class="avail__fill" id="avail-2028-fill" style="--pct: 3%"></div></div>
+          <p class="avail__note" id="avail-2028-note">Dates still available</p>
         </div>
       </div>
 
@@ -670,9 +670,9 @@
     // Availability bars — pull live percentages from availability.json
     (function(){
       var fallback = {
-        '2026': { percent: 100, label: 'Almost fully booked — contact immediately' },
-        '2027': { percent: 90, label: 'Almost fully booked — contact immediately' },
-        '2028': { percent: 0,  label: 'Now open — be first to secure your date' }
+        '2026': { percent: 100, label: 'Fully booked' },
+        '2027': { percent: 100, label: 'Fully booked' },
+        '2028': { percent: 3,  label: 'Dates still available' }
       };
       function apply(data){
         ['2026','2027','2028'].forEach(function(yr){
@@ -741,7 +741,7 @@
       if (dBtn) dBtn.addEventListener('click', function(){ closeModal(); input.focus(); });
       if (modal) modal.addEventListener('click', function(e){ if (e.target === modal) closeModal(); });
 
-      var FAIL = 'Couldn’t check just now — <a href="contact.html">send me your date</a> and I’ll confirm.';
+      var FAIL = 'Couldn’t check just now. <a href="contact.html">Send me your date</a> and I’ll confirm.';
 
       btn.addEventListener('click', function(){
         var val = input.value;
@@ -754,7 +754,7 @@
             if (!data || typeof data.available === 'undefined'){ result.className='datecheck__result'; result.innerHTML = FAIL; return; }
             if (data.available){
               result.className = 'datecheck__result is-free';
-              result.innerHTML = 'Good news — ' + fmt(val) + ' looks free! <a href="contact.html">Let’s lock it in →</a>';
+              result.innerHTML = 'Good news, ' + fmt(val) + ' looks free. <a href="contact.html">Let’s lock it in</a>';
             } else {
               result.textContent = '';
               openModal(val);
