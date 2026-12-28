@@ -242,7 +242,7 @@
 <body class="c-body">
   <a class="skip-link" href="#c-main">Skip to content</a>
 
-  <!-- ======================== 2028 ANNOUNCEMENT LIGHTBOX ======================== -->
+  <!-- ======================== ENGAGEMENT-SEASON CARD ======================== -->
   <style>
     /* Non-blocking corner card (was a full-screen lightbox; full-screen pop-ups
        on mobile are penalised by Google and hide the hero). */
@@ -294,9 +294,9 @@
   <div class="promo-overlay" id="promoOverlay" role="region" aria-labelledby="promoTitle" aria-hidden="true">
     <div class="promo-modal">
       <button class="promo-modal__close" id="promoClose" aria-label="Close announcement">&times;</button>
-      <h2 class="promo-modal__title" id="promoTitle">2028 Bookings Are <span>Now&nbsp;Open</span></h2>
-      <p class="promo-modal__text">After 30 years behind the decks, I'm refining how I work for 2028 and the diary is open. Dates are limited, so secure yours early.</p>
-      <a href="2028.html" class="c-btn c-btn--primary" id="promoCta" style="width:100%; justify-content:center;">See 2028 Bookings</a>
+      <h2 class="promo-modal__title" id="promoTitle">Engaged over <span>Christmas?</span></h2>
+      <p class="promo-modal__text">Congratulations. Before anyone tells you what you need, here's my honest advice for the first few weeks.</p>
+      <a href="checklist.html#engaged" class="c-btn c-btn--primary" id="promoCta" style="width:100%; justify-content:center;">Read my honest advice</a>
       <button class="promo-modal__dismiss" id="promoDismiss">No thanks, maybe later</button>
     </div>
   </div>
@@ -555,24 +555,19 @@
   </footer>
 
   <script>
-    // ── 2028 announcement lightbox ──────────────────────────────────────────
+    // ── Engagement-season card (15 Dec to 31 Jan only; no card the rest of the year) ──
     (function () {
-      var KEY = 'tmw_promo_2028_v1';       // change to re-show to everyone
-      var DELAY = 15000;                   // or sooner, once the visitor scrolls past the hero
+      var DELAY = 1500;                    // shown first, once any cookie message is answered
       var overlay = document.getElementById('promoOverlay');
       if (!overlay) return;
       var closeBtn = document.getElementById('promoClose');
       var dismiss  = document.getElementById('promoDismiss');
       var cta      = document.getElementById('promoCta');
 
-      // Engagement season (15 Dec to 31 Jan): honest advice instead of the 2028 card.
       var now = new Date(), mo = now.getMonth();
-      if ((mo === 11 && now.getDate() >= 15) || mo === 0) {
-        KEY = 'tmw_promo_engaged_' + (mo === 11 ? now.getFullYear() : now.getFullYear() - 1);
-        document.getElementById('promoTitle').innerHTML = 'Engaged over <span>Christmas?</span>';
-        overlay.querySelector('.promo-modal__text').textContent = "Congratulations. Before anyone tells you what you need, here's my honest advice for the first few weeks.";
-        if (cta) { cta.href = 'checklist.html#engaged'; cta.textContent = 'Read my honest advice'; }
-      }
+      if (!((mo === 11 && now.getDate() >= 15) || mo === 0)) return;
+      // One "seen" per season, so it shows once each Christmas.
+      var KEY = 'tmw_promo_engaged_' + (mo === 11 ? now.getFullYear() : now.getFullYear() - 1);
 
       var seen;
       try { seen = localStorage.getItem(KEY); } catch (e) { seen = null; }
