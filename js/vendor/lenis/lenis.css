@@ -25,3 +25,6 @@ html.lenis body {
   transition-duration: 1ms;
   transition-behavior: allow-discrete;
 }
+
+/* TMW: Lenis does the gliding, so switch off the stylesheet's own smooth scroll */
+html.lenis { scroll-behavior: auto !important; }

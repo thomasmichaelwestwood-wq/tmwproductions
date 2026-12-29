@@ -7,7 +7,7 @@
   new window.Lenis({
     autoRaf: true,
     lerp: 0.1,                 // lower = longer glide
-    anchors: { offset: -80 },  // in-page links stop below the fixed nav
+    allowNestedScroll: true,   // pop-ups and other scrolling boxes keep working
     // Leave the wheel alone while the menu has locked the page
     virtualScroll: function () { return document.body.style.overflow !== 'hidden'; }
   });

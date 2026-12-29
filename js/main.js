@@ -61,7 +61,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Close on outside click
     document.addEventListener('click', (e) => {
-      if (!nav.contains(e.target)) {
+      // Only when the menu is open, so this doesn't unlock the page behind a lightbox or pop-up
+      if (navLinks.classList.contains('open') && !nav.contains(e.target)) {
         navLinks.classList.remove('open');
         document.body.style.overflow = '';
       }
