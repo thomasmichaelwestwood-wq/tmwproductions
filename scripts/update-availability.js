@@ -20,12 +20,12 @@ const TOTAL_DATES = { '2026': 40, '2027': 40, '2028': 30 };
 // ── Label thresholds ──────────────────────────────────────────────────────────
 
 function labelForPercent(pct) {
-  if (pct === 0)  return 'Now open — be first to secure your date';
+  if (pct === 0)  return 'Now open. Be first in.';
   if (pct >= 100) return 'Fully booked';
-  if (pct >= 90) return 'Almost fully booked — contact immediately';
+  if (pct >= 90) return 'Almost full. Get in touch now.';
   if (pct >= 75) return 'Limited dates remaining';
-  if (pct >= 50) return 'Filling fast — check your date soon';
-  return 'Dates still available — enquire now';
+  if (pct >= 50) return 'Filling up. Check your date soon.';
+  return 'Dates still available';
 }
 
 // ── Simple iCal parser ────────────────────────────────────────────────────────
