@@ -38,3 +38,10 @@
   to     = "/.netlify/functions/check-availability?mode=percentages"
   status = 200
   force  = true
+
+# The Astro trial is source code, not part of the website
+[[redirects]]
+  from   = "/astro-trial/*"
+  to     = "/"
+  status = 302
+  force  = true
