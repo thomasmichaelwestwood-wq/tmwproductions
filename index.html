@@ -488,10 +488,8 @@
         <div class="avail__row">
           <div class="avail__meta">
             <span class="avail__year">2028</span>
-            <span class="avail__stat" id="avail-2028-stat"><strong>3%</strong> booked</span>
           </div>
-          <div class="avail__track"><div class="avail__fill" id="avail-2028-fill" style="--pct: 3%"></div></div>
-          <p class="avail__note" id="avail-2028-note">Dates still available</p>
+          <p class="avail__note" id="avail-2028-note">Limited dates available</p>
         </div>
       </div>
 
@@ -680,7 +678,7 @@
       var fallback = {
         '2026': { percent: 100, label: 'Fully booked' },
         '2027': { percent: 100, label: 'Fully booked' },
-        '2028': { percent: 3,  label: 'Dates still available' }
+        '2028': { percent: 3,  label: 'Limited dates available' }
       };
       function apply(data){
         ['2026','2027','2028'].forEach(function(yr){

@@ -9,6 +9,7 @@
   },
   "2028": {
     "percent": 3,
-    "label": "Dates still available"
+    "label": "Limited dates available",
+    "override": true
   }
 }
