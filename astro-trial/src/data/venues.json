@@ -1,25 +1,607 @@
 [
   {
     "slug": "beedles-lake",
-    "name": "Beedles Lake",
-    "fullName": "Beedles Lake, Leicestershire",
-    "tag": "Beedles Lake",
     "title": "Wedding DJ at Beedles Lake | TMW Productions",
     "description": "Wedding DJ at Beedles Lake, East Goscote. Award-winning (TWIA 2024), with sound and uplighting for lakeside weddings. Check your date today.",
-    "schemaDescription": "Award-winning wedding DJ at Beedles Lake, Leicestershire. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+    "ogDescription": "Wedding DJ at Beedles Lake, East Goscote. Award-winning (TWIA 2024), with sound and uplighting for lakeside weddings. Check your date today.",
+    "twitter": true,
     "image": "images/IMG_0354.JPG",
+    "icon": "",
+    "extraStyle": "",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": [
+        "LocalBusiness",
+        "EntertainmentBusiness"
+      ],
+      "@id": "https://tmwproductions.co.uk/#business",
+      "name": "TMW Productions",
+      "description": "Award-winning wedding DJ at Beedles Lake, Leicestershire. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+      "url": "https://tmwproductions.co.uk",
+      "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queniborough",
+        "addressRegion": "Leicestershire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Leicester",
+        "Leicestershire",
+        "Loughborough",
+        "Nottingham",
+        "Nottinghamshire",
+        "East Midlands"
+      ],
+      "priceRange": "££",
+      "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+    },
+    "name": "Beedles Lake",
     "intro": "Beedles Lake is a beautiful lakeside venue in Leicestershire offering a unique and picturesque setting for weddings. I've worked here and I know exactly how to make the most of this incredible space.",
-    "about": [
-      "Beedles Lake Golf Centre offers a stunning lakeside setting for weddings, with beautiful views and a relaxed, elegant atmosphere. Its function rooms provide the perfect canvas for a memorable wedding celebration.",
-      "Having worked at Beedles Lake, I know the venue well. I understand how to deliver exceptional sound in the space and how to time the energy of the evening to match the natural flow of a Beedles Lake wedding.",
-      "For outdoor ceremonies by the lake, my wireless battery-powered setup means there are no compromises — your ceremony can happen wherever you've always pictured it."
-    ],
+    "heroCredit": "",
+    "heading": "Beedles Lake, Leicestershire",
+    "aboutHtml": "<p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            Beedles Lake Golf Centre offers a stunning lakeside setting for weddings, with beautiful views and a relaxed, elegant atmosphere. Its function rooms provide the perfect canvas for a memorable wedding celebration.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            Having worked at Beedles Lake, I know the venue well. I understand how to deliver exceptional sound in the space and how to time the energy of the evening to match the natural flow of a Beedles Lake wedding.\n          </p>\n          <p style=\"opacity: 0.85; line-height: 1.8;\">\n            For outdoor ceremonies by the lake, my wireless battery-powered setup means there are no compromises — your ceremony can happen wherever you've always pictured it.</p>",
+    "tailored": "Beedles Lake",
     "points": [
       "Professional sound system perfectly suited to the venue layout",
       "Uplighting included — beautiful against the lakeside backdrop",
       "Wireless battery-powered ceremony music — lakeside or inside",
       "Full day MC and hosting — I handle the day so you can enjoy it",
       "Online planning portal — your music, your way"
-    ]
+    ],
+    "pricingHeading": "Your Options for <span class=\"tone\">Beedles Lake Weddings</span>",
+    "pricingSubtitle": "Simple, transparent pricing, no hidden costs.",
+    "pricingHtml": "<div class=\"venue-pricing\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 3rem auto 0;\">\n        <div  class=\"tile reveal\">\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">Evening Entertainment</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£595</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--outline\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n        <div style=\"position: relative\" class=\"tile tile--featured reveal reveal-delay-1\">\n          <div class=\"tile__flag\">Most Popular</div>\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">All Day Hosting</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£995</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--primary\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n      </div>\n      <p style=\"margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;\" class=\"reveal\">£100 deposit to secure your date. Balance due no later than 7 days before the event.</p>",
+    "testimonialHtml": "",
+    "othersClass": "venues on-purple",
+    "othersStyle": "background: var(--purple-clarity); padding: 4rem 5%;",
+    "otherVenues": [
+      {
+        "slug": "prestwold-hall",
+        "tag": "Prestwold Hall"
+      },
+      {
+        "slug": "quorn-grange",
+        "tag": "Quorn Grange Hotel"
+      },
+      {
+        "slug": "manor-house-quorn",
+        "tag": "Manor House Quorn"
+      },
+      {
+        "slug": "hall-barns",
+        "tag": "The Hall Barns"
+      },
+      {
+        "slug": "old-cow-shed",
+        "tag": "Old Cow Shed"
+      },
+      {
+        "slug": "616",
+        "tag": "The 616 Venue"
+      }
+    ],
+    "ctaHeading": "Planning a Wedding at <span class=\"tone\">Beedles Lake?</span>",
+    "ctaText": "Check your date is still available — weekends and summer dates book up fast."
+  },
+  {
+    "slug": "prestwold-hall",
+    "title": "Wedding DJ at Prestwold Hall, Loughborough | TMW Productions",
+    "description": "Recommended wedding DJ at Prestwold Hall and The Hall Barns, Loughborough. Award-winning and endorsed by the venue's General Manager. Check your date.",
+    "ogDescription": "Recommended wedding DJ at Prestwold Hall and The Hall Barns, Loughborough. Award-winning and endorsed by the venue's General Manager. Check your date.",
+    "twitter": true,
+    "image": "images/IMG_0354.JPG",
+    "icon": "",
+    "extraStyle": "",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": [
+        "LocalBusiness",
+        "EntertainmentBusiness"
+      ],
+      "@id": "https://tmwproductions.co.uk/#business",
+      "name": "TMW Productions",
+      "description": "Award-winning wedding DJ and recommended supplier at Prestwold Hall and The Hall Barns, Loughborough. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+      "url": "https://tmwproductions.co.uk",
+      "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queniborough",
+        "addressRegion": "Leicestershire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Leicester",
+        "Leicestershire",
+        "Loughborough",
+        "Hinckley",
+        "Market Harborough",
+        "Melton Mowbray",
+        "Nottingham",
+        "Nottinghamshire",
+        "East Midlands"
+      ],
+      "priceRange": "££",
+      "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+    },
+    "name": "Prestwold Hall",
+    "intro": "Prestwold Hall is one of Leicestershire's most spectacular wedding venues and I know it inside out. From the grand ceremony rooms to the evening entertainment space, I'll make sure every moment sounds perfect.",
+    "heroCredit": "",
+    "heading": "Prestwold Hall, Loughborough",
+    "aboutHtml": "<p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            Prestwold Hall is a stunning Grade I listed country house set in beautiful Leicestershire countryside near Loughborough. With its sweeping grounds, grand interiors and dedicated event spaces, it provides the perfect backdrop for a truly memorable wedding.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            I've worked at Prestwold Hall many times and understand the acoustics, the layout and exactly what works for both ceremony and evening entertainment. Whether you're using the main hall for your reception or taking advantage of the outdoor spaces, I'll make sure the sound and atmosphere is spot on.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            With all day hosting, I can provide wireless battery-powered ceremony music anywhere on the grounds — no restrictions on where your ceremony takes place.\n          </p>\n          <p style=\"opacity: 0.85; line-height: 1.8;\">\n            I've been on Prestwold Hall's recommended suppliers list for many years, and I also play <a href=\"hall-barns.html\" style=\"color: var(--white); text-decoration: underline;\">The Hall Barns</a>, the converted barn venue on the same estate. You can find out more about the venue at <a href=\"https://prestwold-hall.com/\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--white); text-decoration: underline;\">prestwold-hall.com</a>.</p>",
+    "tailored": "Prestwold Hall",
+    "points": [
+      "Professional sound system sized for the room — never too loud, never too quiet",
+      "Uplighting included — wash the hall in your wedding colours",
+      "Wireless ceremony music — your ceremony, anywhere on the grounds",
+      "Full MC and hosting — working closely with the Prestwold team",
+      "Online planning portal — your playlist, your way, in your own time"
+    ],
+    "pricingHeading": "Your Options for <span class=\"tone\">Prestwold Hall Weddings</span>",
+    "pricingSubtitle": "Simple, transparent pricing, no hidden costs.",
+    "pricingHtml": "<div class=\"venue-pricing\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 3rem auto 0;\">\n        <div  class=\"tile reveal\">\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">Evening Entertainment</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£595</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--outline\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n        <div style=\"position: relative\" class=\"tile tile--featured reveal reveal-delay-1\">\n          <div class=\"tile__flag\">Most Popular</div>\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">All Day Hosting</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£995</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--primary\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n      </div>\n      <p style=\"margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;\" class=\"reveal\">£100 deposit to secure your date. Balance due no later than 7 days before the event.</p>",
+    "testimonialHtml": "<section class=\"on-purple\" style=\"background: var(--purple-clarity); padding: 5rem 5%;\">\n    <div class=\"container text-center\">\n      <div style=\"max-width: 700px; margin: 0 auto;\">\n        <p style=\"font-size: clamp(1.15rem, 1.9vw, 1.4rem); opacity: 0.95; line-height: 1.7; margin-bottom: 1.5rem;\" class=\"reveal\">\n          \"Tom is fantastic — our dancefloor was filled from start to finish! He kept all our guests dancing with songs from every era. I have never seen so many people on the dancefloor and it was full all night.\"\n        </p>\n        <div class=\"reveal\">\n          <strong style=\"font-size: 0.95rem;\">Wedding Client</strong>\n          <span style=\"opacity: 0.78; font-size: 0.9rem;\"> — via Google</span><span class=\"review-stars review-stars--inline\" role=\"img\" aria-label=\"Five stars\">★★★★★</span>\n        </div>\n\n        <div style=\"width: 60px; height: 1px; background: var(--purple-mist); opacity: 0.35; margin: 2.75rem auto;\" class=\"reveal\"></div>\n\n        <img src=\"../images/prestwold-hall-logo.png\" alt=\"Prestwold Hall\" width=\"180\" height=\"127\" loading=\"lazy\" style=\"display: block; width: 180px; height: auto; margin: 0 auto 1.5rem; object-fit: contain;\" class=\"reveal\">\n        <div style=\"font-size: 0.95rem; color: var(--purple-mist); margin-bottom: 1rem;\" class=\"reveal\">From the venue</div>\n        <p style=\"font-size: clamp(1.15rem, 1.9vw, 1.4rem); opacity: 0.95; line-height: 1.7; margin-bottom: 1.5rem;\" class=\"reveal\">\n          \"Tom has been on our recommended suppliers list at Prestwold Hall and The Barns for many years, and it's easy to see why. He's friendly, professional and always delivers, reading the room brilliantly so the dance floor is packed from start to finish. Couples and guests love him, and we love working with him. Highly recommended!\"\n        </p>\n        <div class=\"reveal\">\n          <strong style=\"font-size: 0.95rem;\">Emma Kirtland</strong>\n          <span style=\"opacity: 0.78; font-size: 0.9rem;\"> — General Manager, Prestwold Hall</span>\n        </div>\n        <div style=\"margin-top: 0.9rem;\" class=\"reveal\">\n          <a href=\"https://prestwold-hall.com/\" target=\"_blank\" rel=\"noopener\" style=\"font-size: 0.82rem; letter-spacing: 0.06em; color: var(--purple-mist); text-decoration: none; border-bottom: 1px solid rgba(186,141,189,0.4); padding-bottom: 0.15rem;\">Visit Prestwold Hall <i class=\"fa-solid fa-arrow-up-right-from-square\"></i></a>\n        </div>\n\n        <div style=\"margin-top: 2.5rem;\" class=\"reveal\">\n          <a href=\"../reviews.html\" class=\"btn btn--outline\">Read All Reviews</a>\n        </div>\n      </div>\n    </div>\n  </section>",
+    "othersClass": "venues",
+    "othersStyle": "background: var(--black); padding: 4rem 5%;",
+    "otherVenues": [
+      {
+        "slug": "quorn-grange",
+        "tag": "Quorn Grange Hotel"
+      },
+      {
+        "slug": "manor-house-quorn",
+        "tag": "Manor House Quorn"
+      },
+      {
+        "slug": "hall-barns",
+        "tag": "The Hall Barns"
+      },
+      {
+        "slug": "beedles-lake",
+        "tag": "Beedles Lake"
+      },
+      {
+        "slug": "old-cow-shed",
+        "tag": "Old Cow Shed"
+      },
+      {
+        "slug": "616",
+        "tag": "The 616 Venue"
+      }
+    ],
+    "ctaHeading": "Planning a Wedding at <span class=\"tone\">Prestwold Hall?</span>",
+    "ctaText": "Check your date is still available — weekends and summer dates book up fast."
+  },
+  {
+    "slug": "quorn-grange",
+    "title": "Wedding DJ at Quorn Grange Hotel | TMW Productions",
+    "description": "Wedding DJ at Quorn Grange Hotel, Leicestershire. TMW Productions — TWIA 2024 Award Winner. Trusted DJ hire at Quorn Grange. Check your date today.",
+    "ogDescription": "Wedding DJ at Quorn Grange Hotel, Leicestershire. TMW Productions — TWIA 2024 Award Winner. Trusted DJ hire at Quorn Grange. Check your date today.",
+    "twitter": true,
+    "image": "images/IMG_0354.JPG",
+    "icon": "",
+    "extraStyle": "",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": [
+        "LocalBusiness",
+        "EntertainmentBusiness"
+      ],
+      "@id": "https://tmwproductions.co.uk/#business",
+      "name": "TMW Productions",
+      "description": "Award-winning wedding DJ at Quorn Grange Hotel, Leicestershire. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+      "url": "https://tmwproductions.co.uk",
+      "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queniborough",
+        "addressRegion": "Leicestershire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Leicester",
+        "Leicestershire",
+        "Loughborough",
+        "Nottingham",
+        "Nottinghamshire",
+        "East Midlands"
+      ],
+      "priceRange": "££",
+      "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+    },
+    "name": "Quorn Grange Hotel",
+    "intro": "Quorn Grange Hotel is one of Leicestershire's most loved wedding venues and I'm a recommended supplier there. I know the space, the team, and exactly what it takes to make the night unforgettable.",
+    "heroCredit": "",
+    "heading": "Quorn Grange Hotel",
+    "aboutHtml": "<p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            Nestled on the edge of Quorn village, Quorn Grange Hotel is a charming country house hotel with beautiful function rooms and a warm, intimate atmosphere that lends itself perfectly to weddings of all sizes.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            As a recommended supplier at Quorn Grange, I have a close working relationship with their events team. I know how the evening flows, where to set up for the best sound, and how to make every transition from dinner to dancing feel effortless.\n          </p>\n          <p style=\"opacity: 0.85; line-height: 1.8;\">\n            Whether you're planning a full day or just the evening, I'll handle everything — so you can enjoy every single moment.</p>",
+    "tailored": "Quorn Grange",
+    "points": [
+      "Professional sound system perfectly sized for the Quorn Grange rooms",
+      "Uplighting included, complementing the venue's warm interior",
+      "Wireless ceremony music — outdoors or in, wherever works best for you",
+      "Recommended supplier — trusted by the Quorn Grange team",
+      "Full MC and hosting throughout the day"
+    ],
+    "pricingHeading": "Your Options for <span class=\"tone\">Quorn Grange Weddings</span>",
+    "pricingSubtitle": "Simple, transparent pricing, no hidden costs.",
+    "pricingHtml": "<div class=\"venue-pricing\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 3rem auto 0;\">\n        <div  class=\"tile reveal\">\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">Evening Entertainment</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£450</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--outline\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n        <div style=\"position: relative\" class=\"tile tile--featured reveal reveal-delay-1\">\n          <div class=\"tile__flag\">Most Popular</div>\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">All Day Hosting</div>\n          <div class=\"t-label\" style=\"color: var(--purple-mist); margin-bottom: 1rem;\">Contact for price</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">Tailored to your full day — get in touch for a quote</p>\n          <a href=\"../contact.html\" class=\"btn btn--primary\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n      </div>\n      <p style=\"margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;\" class=\"reveal\">£100 deposit to secure your date. Balance due no later than 7 days before the event.</p>",
+    "testimonialHtml": "",
+    "othersClass": "venues on-purple",
+    "othersStyle": "background: var(--purple-clarity); padding: 4rem 5%;",
+    "otherVenues": [
+      {
+        "slug": "prestwold-hall",
+        "tag": "Prestwold Hall"
+      },
+      {
+        "slug": "manor-house-quorn",
+        "tag": "Manor House Quorn"
+      },
+      {
+        "slug": "hall-barns",
+        "tag": "The Hall Barns"
+      },
+      {
+        "slug": "beedles-lake",
+        "tag": "Beedles Lake"
+      },
+      {
+        "slug": "old-cow-shed",
+        "tag": "Old Cow Shed"
+      },
+      {
+        "slug": "616",
+        "tag": "The 616 Venue"
+      }
+    ],
+    "ctaHeading": "Planning a Wedding at <span class=\"tone\">Quorn Grange?</span>",
+    "ctaText": "Check your date is still available — weekends and summer dates book up fast."
+  },
+  {
+    "slug": "manor-house-quorn",
+    "title": "Wedding DJ at Manor House Quorn | TMW Productions",
+    "description": "Wedding DJ at Manor House Quorn, Leicestershire. TMW Productions — TWIA 2024 Award Winner. Experienced DJ hire at The Manor House. Check your date today.",
+    "ogDescription": "Wedding DJ at Manor House Quorn, Leicestershire. TMW Productions — TWIA 2024 Award Winner. Experienced DJ hire at The Manor House. Check your date today.",
+    "twitter": true,
+    "image": "images/IMG_0354.JPG",
+    "icon": "",
+    "extraStyle": "",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": [
+        "LocalBusiness",
+        "EntertainmentBusiness"
+      ],
+      "@id": "https://tmwproductions.co.uk/#business",
+      "name": "TMW Productions",
+      "description": "Award-winning wedding DJ at Manor House Quorn, Leicestershire. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+      "url": "https://tmwproductions.co.uk",
+      "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queniborough",
+        "addressRegion": "Leicestershire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Leicester",
+        "Leicestershire",
+        "Loughborough",
+        "Nottingham",
+        "Nottinghamshire",
+        "East Midlands"
+      ],
+      "priceRange": "££",
+      "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+    },
+    "name": "Manor House Quorn",
+    "intro": "The Manor House in Quorn is a beautifully characterful venue that deserves an equally brilliant DJ. I've worked here many times, I know the space and I know how to make a night here truly special.",
+    "heroCredit": "",
+    "heading": "The Manor House, Quorn",
+    "aboutHtml": "<p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            The Manor House in Quorn is a stunning historic property with characterful rooms, exposed beams and a warmth that makes every wedding feel genuinely special. It's a venue that rewards a DJ who understands atmosphere.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            I've had the pleasure of providing entertainment here on many occasions. I understand how the evening flows, where the energy builds and exactly how to work the room to ensure every guest has an incredible time.\n          </p>\n          <p style=\"opacity: 0.85; line-height: 1.8;\">\n            All day hosting and evening only — including wireless ceremony music wherever it works best for you at the venue.</p>",
+    "tailored": "The Manor House",
+    "points": [
+      "Sound system chosen and sized for the venue's character and acoustics",
+      "Uplighting included — warm, elegant lighting to complement the interior",
+      "Wireless battery-powered ceremony music — any location on site",
+      "Full MC and hosting — managing the day so you don't have to",
+      "Online planning portal — build your perfect wedding soundtrack at your own pace"
+    ],
+    "pricingHeading": "Your Options for <span class=\"tone\">Manor House Weddings</span>",
+    "pricingSubtitle": "Simple, transparent pricing, no hidden costs.",
+    "pricingHtml": "<div class=\"venue-pricing\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 3rem auto 0;\">\n        <div  class=\"tile reveal\">\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">Evening Entertainment</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£595</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--outline\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n        <div style=\"position: relative\" class=\"tile tile--featured reveal reveal-delay-1\">\n          <div class=\"tile__flag\">Most Popular</div>\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">All Day Hosting</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£995</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--primary\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n      </div>\n      <p style=\"margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;\" class=\"reveal\">£100 deposit to secure your date. Balance due no later than 7 days before the event.</p>",
+    "testimonialHtml": "",
+    "othersClass": "venues on-purple",
+    "othersStyle": "background: var(--purple-clarity); padding: 4rem 5%;",
+    "otherVenues": [
+      {
+        "slug": "prestwold-hall",
+        "tag": "Prestwold Hall"
+      },
+      {
+        "slug": "quorn-grange",
+        "tag": "Quorn Grange Hotel"
+      },
+      {
+        "slug": "hall-barns",
+        "tag": "The Hall Barns"
+      },
+      {
+        "slug": "beedles-lake",
+        "tag": "Beedles Lake"
+      },
+      {
+        "slug": "old-cow-shed",
+        "tag": "Old Cow Shed"
+      },
+      {
+        "slug": "616",
+        "tag": "The 616 Venue"
+      }
+    ],
+    "ctaHeading": "Planning a Wedding at <span class=\"tone\">The Manor House?</span>",
+    "ctaText": "Check your date is still available — weekends and summer dates book up fast."
+  },
+  {
+    "slug": "hall-barns",
+    "title": "Wedding DJ at The Hall Barns, Prestwold Hall | TMW",
+    "description": "Recommended wedding DJ at The Hall Barns, Prestwold Hall, Loughborough. Award-winning, with sound and uplighting made for barns. Check your date.",
+    "ogDescription": "Recommended wedding DJ at The Hall Barns, Prestwold Hall, Loughborough. Award-winning, with sound and uplighting made for barns. Check your date.",
+    "twitter": true,
+    "image": "images/IMG_0354.JPG",
+    "icon": "",
+    "extraStyle": "",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": [
+        "LocalBusiness",
+        "EntertainmentBusiness"
+      ],
+      "@id": "https://tmwproductions.co.uk/#business",
+      "name": "TMW Productions",
+      "description": "Award-winning wedding DJ and recommended supplier at The Hall Barns on the Prestwold Hall estate, Loughborough. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+      "url": "https://tmwproductions.co.uk",
+      "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queniborough",
+        "addressRegion": "Leicestershire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Leicester",
+        "Leicestershire",
+        "Loughborough",
+        "Nottingham",
+        "Nottinghamshire",
+        "East Midlands"
+      ],
+      "priceRange": "££",
+      "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+    },
+    "name": "The Hall Barns",
+    "intro": "The Hall Barns, on the Prestwold Hall estate near Loughborough, is a stunning rustic barn venue with bags of character, exactly the kind of space that comes alive with great lighting, great sound, and a DJ who knows how to own the room.",
+    "heroCredit": "",
+    "heading": "The Hall Barns at Prestwold Hall",
+    "aboutHtml": "<p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            The Hall Barns is a beautiful rustic barn venue on the Prestwold Hall estate near Loughborough, with exposed beams, natural stone and a relaxed, warm atmosphere that works brilliantly for both intimate and larger weddings.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            Barn venues have a unique acoustic character and I know exactly how to work with that to deliver a sound that fills the space without overwhelming it. Uplighting is particularly spectacular in barn settings, bringing the natural textures of the venue to life in your wedding colours.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            For outdoor ceremonies, I use wireless, battery-powered equipment — so your ceremony can take place exactly where you want it, with no compromise on sound quality.\n          </p>\n          <p style=\"opacity: 0.85; line-height: 1.8;\">\n            I've been a recommended supplier at Prestwold Hall and The Hall Barns for many years, so I know the team and both spaces well. If you're weighing up the barn against the house itself, have a look at my <a href=\"prestwold-hall.html\" style=\"color: var(--white); text-decoration: underline;\">Prestwold Hall page</a>, or visit <a href=\"https://prestwold-hall.com/\" target=\"_blank\" rel=\"noopener\" style=\"color: var(--white); text-decoration: underline;\">prestwold-hall.com</a>.</p>",
+    "tailored": "The Hall Barns",
+    "points": [
+      "Professional sound system calibrated for barn acoustics",
+      "Uplighting included — stunning against exposed stone and timber beams",
+      "Wireless battery-powered ceremony music — outdoors or inside",
+      "Full day MC and hosting — ceremony through to last dance",
+      "Online planning portal — your perfect playlist, built your way"
+    ],
+    "pricingHeading": "Your Options for <span class=\"tone\">Weddings at The Hall Barns</span>",
+    "pricingSubtitle": "Simple, transparent pricing, no hidden costs.",
+    "pricingHtml": "<div class=\"venue-pricing\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 3rem auto 0;\">\n        <div  class=\"tile reveal\">\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">Evening Entertainment</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£595</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--outline\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n        <div style=\"position: relative\" class=\"tile tile--featured reveal reveal-delay-1\">\n          <div class=\"tile__flag\">Most Popular</div>\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">All Day Hosting</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£995</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--primary\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n      </div>\n      <p style=\"margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;\" class=\"reveal\">£100 deposit to secure your date. Balance due no later than 7 days before the event.</p>",
+    "testimonialHtml": "<section class=\"on-purple\" style=\"background: var(--purple-clarity); border-top: 1px solid rgba(186,141,189,0.2); padding: 5rem 5%;\">\n    <div class=\"container text-center\">\n      <div style=\"max-width: 700px; margin: 0 auto;\">\n        <img src=\"../images/prestwold-hall-logo.png\" alt=\"Prestwold Hall\" width=\"180\" height=\"127\" loading=\"lazy\" style=\"display: block; width: 180px; height: auto; margin: 0 auto 1.5rem; object-fit: contain;\" class=\"reveal\">\n        <div style=\"font-size: 0.95rem; color: var(--purple-mist); margin-bottom: 1rem;\" class=\"reveal\">From the venue</div>\n        <p style=\"font-size: clamp(1.15rem, 1.9vw, 1.4rem); opacity: 0.95; line-height: 1.7; margin-bottom: 1.5rem;\" class=\"reveal\">\n          \"Tom has been on our recommended suppliers list at Prestwold Hall and The Barns for many years, and it's easy to see why. He's friendly, professional and always delivers, reading the room brilliantly so the dance floor is packed from start to finish. Couples and guests love him, and we love working with him. Highly recommended!\"\n        </p>\n        <div class=\"reveal\">\n          <strong style=\"font-size: 0.95rem;\">Emma Kirtland</strong>\n          <span style=\"opacity: 0.78; font-size: 0.9rem;\"> — General Manager, Prestwold Hall</span>\n        </div>\n        <div style=\"margin-top: 0.9rem;\" class=\"reveal\">\n          <a href=\"https://prestwold-hall.com/\" target=\"_blank\" rel=\"noopener\" style=\"font-size: 0.82rem; letter-spacing: 0.06em; color: var(--purple-mist); text-decoration: none; border-bottom: 1px solid rgba(186,141,189,0.4); padding-bottom: 0.15rem;\">Visit Prestwold Hall <i class=\"fa-solid fa-arrow-up-right-from-square\"></i></a>\n        </div>\n      </div>\n    </div>\n  </section>",
+    "othersClass": "venues",
+    "othersStyle": "background: var(--black); padding: 4rem 5%;",
+    "otherVenues": [
+      {
+        "slug": "prestwold-hall",
+        "tag": "Prestwold Hall"
+      },
+      {
+        "slug": "quorn-grange",
+        "tag": "Quorn Grange Hotel"
+      },
+      {
+        "slug": "manor-house-quorn",
+        "tag": "Manor House Quorn"
+      },
+      {
+        "slug": "beedles-lake",
+        "tag": "Beedles Lake"
+      },
+      {
+        "slug": "old-cow-shed",
+        "tag": "Old Cow Shed"
+      },
+      {
+        "slug": "616",
+        "tag": "The 616 Venue"
+      }
+    ],
+    "ctaHeading": "Planning a Wedding at <span class=\"tone\">The Hall Barns?</span>",
+    "ctaText": "Check your date is still available — weekends and summer dates book up fast."
+  },
+  {
+    "slug": "old-cow-shed",
+    "title": "Wedding DJ at The Old Cow Shed | TMW Productions",
+    "description": "Wedding DJ at The Old Cow Shed, Old Dalby. Award-winning (TWIA 2024), with sound and uplighting made for rustic venues. Check your date today.",
+    "ogDescription": "Wedding DJ at The Old Cow Shed, Old Dalby. Award-winning (TWIA 2024), with sound and uplighting made for rustic venues. Check your date today.",
+    "twitter": true,
+    "image": "images/IMG_0354.JPG",
+    "icon": "",
+    "extraStyle": "\n    /* On-site photography by @thomasbone.photo */\n    .page-hero::before { background-image: url('../images/ocs-dj-booth.jpg'); background-position: center 32%; }\n    .venue-hero-credit {\n      position: absolute; z-index: 3; right: 1rem; bottom: 0.8rem;\n      font-family: var(--font-body); font-size: 0.7rem; letter-spacing: 0.04em;\n      color: rgba(255,255,255,0.85);\n      background: linear-gradient(to left, rgba(0,0,0,0.5), transparent);\n      padding: 0.3rem 0.7rem;\n    }\n    .venue-hero-credit i { color: var(--purple-mist); margin-right: 0.3rem; }\n    .venue-hero-credit a { color: inherit; text-decoration: none; }\n    .venue-hero-credit a:hover { text-decoration: underline; }\n  ",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": [
+        "LocalBusiness",
+        "EntertainmentBusiness"
+      ],
+      "@id": "https://tmwproductions.co.uk/#business",
+      "name": "TMW Productions",
+      "description": "Award-winning wedding DJ at The Old Cow Shed, Leicestershire. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+      "url": "https://tmwproductions.co.uk",
+      "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queniborough",
+        "addressRegion": "Leicestershire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Leicester",
+        "Leicestershire",
+        "Loughborough",
+        "Nottingham",
+        "Nottinghamshire",
+        "East Midlands"
+      ],
+      "priceRange": "££",
+      "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+    },
+    "name": "The Old Cow Shed",
+    "intro": "The Old Cow Shed is a beautifully converted rustic venue with incredible character. The kind of space that begs for great lighting and music that fills every corner and that's exactly what I deliver.",
+    "heroCredit": "<span class=\"venue-hero-credit\"><i class=\"fa-solid fa-camera\"></i><a href=\"https://www.instagram.com/thomasbone.photo/\" target=\"_blank\" rel=\"noopener\">@thomasbone.photo</a></span>",
+    "heading": "The Old Cow Shed",
+    "aboutHtml": "<p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            The Old Cow Shed is a beautifully converted agricultural building that has become one of Leicestershire's most sought-after rustic wedding venues. Exposed beams, stone walls and a relaxed countryside atmosphere make it a truly special place to celebrate.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            Rustic venues like this one have unique acoustic properties and I know exactly how to work with them. Uplighting transforms the raw character of the space into something magical, and I pride myself on getting the sound right in every corner of the room.\n          </p>\n          <p style=\"opacity: 0.85; line-height: 1.8;\">\n            For outdoor ceremonies in the surrounding grounds, my wireless battery-powered system means your vows can happen wherever feels right, no wires, no limitations.</p>",
+    "tailored": "The Old Cow Shed",
+    "points": [
+      "Professional sound calibrated for converted agricultural space acoustics",
+      "Uplighting included — spectacular against exposed stone and beams",
+      "Wireless battery-powered ceremony music — outdoors or in",
+      "Full day MC and hosting throughout",
+      "Online planning portal — build your perfect playlist in your own time"
+    ],
+    "pricingHeading": "Your Options for <span class=\"tone\">Old Cow Shed Weddings</span>",
+    "pricingSubtitle": "Simple, transparent pricing, no hidden costs.",
+    "pricingHtml": "<div class=\"venue-pricing\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 3rem auto 0;\">\n        <div  class=\"tile reveal\">\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">Evening Entertainment</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£595</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--outline\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n        <div style=\"position: relative\" class=\"tile tile--featured reveal reveal-delay-1\">\n          <div class=\"tile__flag\">Most Popular</div>\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">All Day Hosting</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£995</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--primary\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n      </div>\n      <p style=\"margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;\" class=\"reveal\">£100 deposit to secure your date. Balance due no later than 7 days before the event.</p>",
+    "testimonialHtml": "",
+    "othersClass": "venues on-purple",
+    "othersStyle": "background: var(--purple-clarity); padding: 4rem 5%;",
+    "otherVenues": [
+      {
+        "slug": "prestwold-hall",
+        "tag": "Prestwold Hall"
+      },
+      {
+        "slug": "quorn-grange",
+        "tag": "Quorn Grange Hotel"
+      },
+      {
+        "slug": "manor-house-quorn",
+        "tag": "Manor House Quorn"
+      },
+      {
+        "slug": "hall-barns",
+        "tag": "The Hall Barns"
+      },
+      {
+        "slug": "beedles-lake",
+        "tag": "Beedles Lake"
+      },
+      {
+        "slug": "616",
+        "tag": "The 616 Venue"
+      }
+    ],
+    "ctaHeading": "Planning a Wedding at <span class=\"tone\">The Old Cow Shed?</span>",
+    "ctaText": "Check your date is still available — weekends and summer dates book up fast."
+  },
+  {
+    "slug": "616",
+    "title": "Wedding DJ at The 616 Venue | TMW Productions",
+    "description": "Wedding DJ at The 616 Venue, Newark-on-Trent, Nottinghamshire. TMW Productions — TWIA 2024 Award Winner and recommended supplier. Check your date today.",
+    "ogDescription": "Wedding DJ at The 616 Venue, Newark-on-Trent, Nottinghamshire. TMW Productions — TWIA 2024 Award Winner and recommended supplier.",
+    "twitter": true,
+    "image": "images/IMG_0354.JPG",
+    "icon": "images/favcon.png",
+    "extraStyle": "",
+    "schema": {
+      "@context": "https://schema.org",
+      "@type": [
+        "LocalBusiness",
+        "EntertainmentBusiness"
+      ],
+      "@id": "https://tmwproductions.co.uk/#business",
+      "name": "TMW Productions",
+      "description": "Award-winning wedding DJ and recommended supplier at The 616 Venue, Newark-on-Trent, Nottinghamshire. TWIA 2024 Wedding DJ of the Year – East Midlands.",
+      "url": "https://tmwproductions.co.uk",
+      "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Queniborough",
+        "addressRegion": "Leicestershire",
+        "addressCountry": "GB"
+      },
+      "areaServed": [
+        "Newark-on-Trent",
+        "Nottinghamshire",
+        "Nottingham",
+        "Leicestershire",
+        "Lincolnshire",
+        "East Midlands"
+      ],
+      "priceRange": "££",
+      "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+    },
+    "name": "The 616 Venue",
+    "intro": "Tucked into Sherwood Forest near Newark-on-Trent, The 616 Venue is one of Nottinghamshire's most characterful wedding venues and I'm a recommended supplier there. I know the space, the team, and exactly what it takes to fill that dance floor.",
+    "heroCredit": "",
+    "heading": "The 616 Venue",
+    "aboutHtml": "<p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            Set within Sherwood Forest at Wellow, near Newark-on-Trent, The 616 Venue (by Forest Events) is a striking, self-contained wedding venue with a banqueting hall, a dining area, landscaped courtyard and grounds, and its own private nightclub and bar for when the party really gets going.\n          </p>\n          <p style=\"opacity: 0.85; margin-bottom: 1.2rem; line-height: 1.8;\">\n            As a recommended supplier at The 616 Venue, I know how the day flows, where to set up for the best sound, and how to make the move from dinner into that nightclub feel seamless.\n          </p>\n          <p style=\"opacity: 0.85; line-height: 1.8;\">\n            With on-site accommodation and everything under one roof, it's built for a proper celebration — and I'll make sure the music more than keeps up.</p>",
+    "tailored": "The 616 Venue",
+    "points": [
+      "Professional sound system that fills the hall and the nightclub alike",
+      "Uplighting included — set the room in your wedding colours",
+      "Wireless ceremony music — courtyard, grounds or indoors",
+      "Recommended supplier — trusted by the Forest Events team",
+      "Full MC and hosting throughout the day"
+    ],
+    "pricingHeading": "Your Options for <span class=\"tone\">The 616 Venue</span>",
+    "pricingSubtitle": "Simple, transparent pricing, no hidden costs.",
+    "pricingHtml": "<div class=\"venue-pricing\" style=\"display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; max-width: 800px; margin: 3rem auto 0;\">\n        <div  class=\"tile reveal\">\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">Evening Entertainment</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£595</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--outline\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n        <div style=\"position: relative\" class=\"tile tile--featured reveal reveal-delay-1\">\n          <div class=\"tile__flag\">Most Popular</div>\n          <div class=\"t-label\" style=\"margin-bottom: 0.5rem;\">All Day Hosting</div>\n          <div class=\"t-figure\" style=\"font-size: 2.5rem; color: var(--purple-mist); line-height: 1; margin-bottom: 1rem;\">£995</div>\n          <p style=\"font-size: 0.85rem; opacity: 0.7; margin-bottom: 1.5rem;\">From — final price confirmed at enquiry</p>\n          <a href=\"../contact.html\" class=\"btn btn--primary\" style=\"width: 100%; text-align: center;\">Enquire Now</a>\n        </div>\n      </div>\n      <p style=\"margin-top: 2rem; opacity: 0.5; font-size: 0.8rem;\" class=\"reveal\">£100 deposit to secure your date. Balance due no later than 7 days before the event.</p>",
+    "testimonialHtml": "",
+    "othersClass": "venues on-purple",
+    "othersStyle": "background: var(--purple-clarity); padding: 4rem 5%;",
+    "otherVenues": [
+      {
+        "slug": "quorn-grange",
+        "tag": "Quorn Grange Hotel"
+      },
+      {
+        "slug": "prestwold-hall",
+        "tag": "Prestwold Hall"
+      },
+      {
+        "slug": "manor-house-quorn",
+        "tag": "Manor House Quorn"
+      },
+      {
+        "slug": "hall-barns",
+        "tag": "The Hall Barns"
+      },
+      {
+        "slug": "beedles-lake",
+        "tag": "Beedles Lake"
+      },
+      {
+        "slug": "old-cow-shed",
+        "tag": "Old Cow Shed"
+      }
+    ],
+    "ctaHeading": "Planning a Wedding at <span class=\"tone\">The 616 Venue?</span>",
+    "ctaText": "Check your date is still available — weekends and summer dates book up fast."
   }
 ]
