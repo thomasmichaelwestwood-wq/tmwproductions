@@ -108,7 +108,9 @@
         radial-gradient(ellipse 70% 45% at 50% 28%, rgba(13,0,20,0.55), transparent 70%);
     }
     .c-hero--photo .arc { z-index: 1; inset: 37% 0 auto; }
-    @media (max-width: 600px) { .c-hero--photo .arc { inset: 38% 0 auto; } }
+    /* Phones: widen the arc so its crest reads as a band of light under the buttons, and fix its size
+       so it lands in the same place whatever the screen height */
+    @media (max-width: 600px) { .c-hero--photo { overflow: clip; } .c-hero--photo .arc { inset: 17.75rem -70% auto; height: 44rem; } }
     .c-hero__credit { position: absolute; z-index: 2; right: 5%; bottom: 1.2rem; margin: 0; font-size: 0.75rem; opacity: 0.7; }
     .c-hero__credit a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
     .c-facts { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem clamp(2rem, 6vw, 5rem); max-width: 1200px; margin: clamp(2.5rem, 5vw, 4rem) auto 0; text-align: center; }
@@ -236,7 +238,9 @@
     }
   </style>
   <script src="js/analytics.js" defer></script>
-  <link rel="stylesheet" href="hero-arc/hero-arc.css" />
+  <!-- The arc is decorative and fades in after load, so its stylesheet must not hold up first paint -->
+  <link rel="stylesheet" href="hero-arc/hero-arc.css" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="hero-arc/hero-arc.css" /></noscript>
   <link rel="stylesheet" href="css/refresh.css" />
 </head>
 <body class="c-body">
