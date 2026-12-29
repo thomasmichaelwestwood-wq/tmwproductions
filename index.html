@@ -99,7 +99,7 @@
     .c-proof .c-facts { margin-top: 0; }
 
     /* Hero photo: darkened where the words sit, open lower down where the arc runs through it */
-    .c-hero--photo { isolation: isolate; }
+    .c-hero--photo { isolation: isolate; overflow: clip; }
     .c-hero__photo { position: absolute; inset: 0; z-index: 0; width: 100%; height: 100%; object-fit: cover; object-position: 55% 45%; }
     .c-hero__shade {
       position: absolute; inset: 0; z-index: 0; pointer-events: none;
@@ -238,6 +238,10 @@
     }
   </style>
   <script src="js/analytics.js" defer></script>
+  <link rel="stylesheet" href="js/vendor/lenis/lenis.css" />
+  <script src="js/vendor/lenis/lenis.min.js" defer></script>
+  <script src="js/smooth-scroll.js" defer></script>
+  <script src="js/parallax.js" defer></script>
   <!-- The arc is decorative and fades in after load, so its stylesheet must not hold up first paint -->
   <link rel="stylesheet" href="hero-arc/hero-arc.css" media="print" onload="this.media='all'" />
   <noscript><link rel="stylesheet" href="hero-arc/hero-arc.css" /></noscript>
@@ -295,7 +299,7 @@
     }
   </style>
 
-  <div class="promo-overlay" id="promoOverlay" role="region" aria-labelledby="promoTitle" aria-hidden="true">
+  <div class="promo-overlay" data-lenis-prevent id="promoOverlay" role="region" aria-labelledby="promoTitle" aria-hidden="true">
     <div class="promo-modal">
       <button class="promo-modal__close" id="promoClose" aria-label="Close announcement">&times;</button>
       <h2 class="promo-modal__title" id="promoTitle">Engaged over <span>Christmas?</span></h2>
@@ -697,7 +701,7 @@
   </script>
 
   <!-- ── Date-unavailable pop-up ── -->
-  <div class="dc-modal" id="dcModal" role="dialog" aria-modal="true" aria-labelledby="dcModalTitle" aria-hidden="true">
+  <div class="dc-modal" id="dcModal" data-lenis-prevent role="dialog" aria-modal="true" aria-labelledby="dcModalTitle" aria-hidden="true">
     <div class="dc-modal__box">
       <button class="dc-modal__close" id="dcModalClose" aria-label="Close">&times;</button>
       <span class="dc-modal__badge">Date Check</span>

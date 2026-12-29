@@ -1,0 +1,19 @@
+---
+// One copy, used by every page. `base` is the path back to the site root.
+const { base = '' } = Astro.props;
+---
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href={`${base}index.html`} class="nav__logo"><img src={`${base}images/TMW_Full_PurpleWhite.webp`} alt="TMW Productions" class="nav__logo-img"></a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href={`${base}weddings.html`}>Weddings</a></li>
+      <li><a href={`${base}venues.html`}>Venues</a></li>
+      <li><a href={`${base}gallery.html`}>Gallery</a></li>
+      <li><a href={`${base}reviews.html`}>Reviews</a></li>
+      <li><a href={`${base}about.html`}>About</a></li>
+      <li><a href={`${base}contact.html`} class="nav__cta">Book Now</a></li>
+    </ul>
+    <div class="nav__hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
