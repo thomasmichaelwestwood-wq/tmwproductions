@@ -1,0 +1,75 @@
+---
+// The <head> every page shares. Each page passes its own title, description and address.
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+
+const { title, description, path, image, schemaDescription, base = '' } = Astro.props;
+const site = 'https://tmwproductions.co.uk';
+const url = `${site}/${path}`;
+const schema = {
+  "@context": "https://schema.org",
+  "@type": [
+    "LocalBusiness",
+    "EntertainmentBusiness"
+  ],
+  "@id": "https://tmwproductions.co.uk/#business",
+  "name": "TMW Productions",
+  "description": schemaDescription,
+  "url": "https://tmwproductions.co.uk",
+  "image": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+  "logo": "https://tmwproductions.co.uk/images/TMW_Full_PurpleWhite.webp",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Queniborough",
+    "addressRegion": "Leicestershire",
+    "addressCountry": "GB"
+  },
+  "areaServed": [
+    "Leicester",
+    "Leicestershire",
+    "Loughborough",
+    "Nottingham",
+    "Nottinghamshire",
+    "East Midlands"
+  ],
+  "priceRange": "££",
+  "award": "Wedding DJ of the Year – East Midlands, TWIA 2024"
+};
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content={description} />
+  <title>{title}</title>
+  <link rel="canonical" href={url} />
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="TMW Productions">
+  <meta property="og:title" content={title}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={url}>
+  <meta property="og:image" content={`${site}/${image}`}>
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content={title}>
+  <meta name="twitter:description" content={description}>
+  <meta name="twitter:image" content={`${site}/${image}`}>
+  <link rel="stylesheet" href={`${base}css/style.css`} />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+  <script is:inline src={`${base}js/analytics.js`} defer></script>
+  <link rel="stylesheet" href={`${base}css/refresh.css`} />
+</head>
+<body>
+
+  <Header base={base} />
+
+  <slot />
+
+  <Footer base={base} />
+
+  <script is:inline src={`${base}js/main.js`}></script>
+</body>
+</html>
