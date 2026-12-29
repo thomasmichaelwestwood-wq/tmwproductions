@@ -1,0 +1,3 @@
+# GitHub Pages only (the live site is on Netlify). The Astro trial is source code Jekyll cannot read.
+exclude:
+  - astro-trial
