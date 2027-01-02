@@ -87,6 +87,8 @@
     .day__stage img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity .5s ease-out, transform .9s ease-out; }
     .day__stage img.on { opacity: 1; transform: none; }
     @media (min-width: 800px) { .day__stage { aspect-ratio: 16/9; } }
+    .day__credit { position: absolute; z-index: 1; right: 0; bottom: 0; padding: .4rem .8rem; font-size: .75rem; background: rgba(13,0,20,.65); border-top-left-radius: 12px; }
+    .day__credit:empty { display: none; }
     .day input { width: 100%; margin: 1.8rem 0 .4rem; accent-color: var(--white); height: 2rem; cursor: pointer; }
     .day__tabs { display: flex; flex-wrap: wrap; gap: .5rem; }
     .day__tabs button { font: inherit; font-size: .85rem; color: var(--white); background: none; border: 1px solid rgba(255,255,255,.35); border-radius: 50px; padding: .45rem 1rem; cursor: pointer; transition: background .2s ease-out, color .2s ease-out; }
@@ -162,12 +164,13 @@
         <h2 id="dayTitle" class="fade">Your wedding day, with me in it</h2>
         <p class="day__intro fade">Drag from the ceremony to the last dance and see what I'm doing while you're busy getting married.</p>
         <div class="day__stage" id="stage">
-          <img class="on" src="images/trial/ceremony.webp" alt="A pink neon sign reading Crazy in Love on a DJ booth" loading="lazy" />
+          <img class="on" src="images/trial/ceremony.webp" alt="A flower-lined ceremony aisle in an oak-framed room, with a man in a dinner suit at the front" style="object-position:50% 50%" data-credit="Neil Redfern" data-url="https://www.neilredfern.com/" loading="lazy" />
           <img src="images/trial/drinks.webp" alt="A wedding guest laughing with a drink in hand" loading="lazy" />
-          <img src="images/trial/breakfast.webp" alt="Tom set up in a marquee with flowers around the booth" loading="lazy" />
-          <img src="images/trial/firstdance.webp" alt="Guests circled around a couple's first dance in a barn" loading="lazy" />
+          <img src="images/trial/breakfast.webp" alt="Tom speaking into a microphone beside a speaker during a wedding meal" style="object-position:55% 20%" data-credit="KH Photography Ltd" loading="lazy" />
+          <img src="images/trial/firstdance.webp" alt="A man with a microphone on a misty dance floor beside large light-up letters" style="object-position:34% 55%" data-credit="Helen Williams" data-url="https://helenwilliamsphotography.co.uk/" loading="lazy" />
           <img src="images/trial/floor.webp" alt="A packed dance floor with glow sticks" loading="lazy" />
           <img src="images/trial/lastdance.webp" alt="A bride and groom dancing hand in hand" loading="lazy" />
+          <span class="day__credit" id="dayCredit"></span>
         </div>
         <label for="daySlider" class="day__note">Slide through the day</label>
         <input type="range" id="daySlider" min="0" max="5" step="1" value="0" />
@@ -222,7 +225,7 @@
     </section>
   </main>
 
-  <footer class="foot"><div class="wrap">TMW Productions. Weddings with a real person, across Leicestershire and the East Midlands. <a href="mailto:info@tmwproductions.co.uk">info@tmwproductions.co.uk</a>. Photography includes work by @thomasbone.photo.</div></footer>
+  <footer class="foot"><div class="wrap">TMW Productions. Weddings with a real person, across Leicestershire and the East Midlands. <a href="mailto:info@tmwproductions.co.uk">info@tmwproductions.co.uk</a>. Photography includes work by @thomasbone.photo, Neil Redfern, Helen Williams and KH Photography Ltd.</div></footer>
 
   <script>
   (function () {
@@ -288,6 +291,14 @@
       pics.forEach(function (p, k) { p.classList.toggle('on', k === now); });
       tabs.querySelectorAll('button').forEach(function (b, k) { b.setAttribute('aria-pressed', k === now); });
       document.getElementById('dayHead').textContent = day[now][0];
+      var credit = document.getElementById('dayCredit'), pic = pics[now];
+      credit.textContent = '';
+      if (pic.dataset.credit) {
+        var c = document.createElement(pic.dataset.url ? 'a' : 'span');
+        if (pic.dataset.url) { c.href = pic.dataset.url; c.target = '_blank'; c.rel = 'noopener'; }
+        c.textContent = 'Photo: ' + pic.dataset.credit;
+        credit.appendChild(c);
+      }
       document.getElementById('dayText').textContent = day[now][1];
     }
     day.forEach(function (d, i) {
